@@ -1,0 +1,2575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeoScience Level 3 (Grade 7, SMBP 1.4) · Module 4 (Lessons 1–7) Workbook Answer Key &amp; Self-Grading App</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --emerald-950: #0B2E22;
+      --emerald-900: #0F3D2E;
+      --emerald-700: #1B6B4A;
+      --emerald-600: #227D57;
+      --emerald-100: #E6F4EC;
+      --emerald-50:  #F3F8F5;
+      --gold-700:    #9A4D0C;
+      --gold-600:    #C96A1B;
+      --gold-500:    #D97706;
+      --gold-100:    #FEF3C7;
+      --gold-50:     #FFFBEB;
+      --ink-900:     #18221D;
+      --ink-700:     #33443C;
+      --ink-500:     #5A6E64;
+      --border:      #CFE0D6;
+      --surface:     #FFFFFF;
+      --ok-bg:       #DCFCE7;
+      --ok-border:   #16A34A;
+      --ok-text:     #14532D;
+      --rev-bg:      #FEE2E2;
+      --rev-border:  #DC2626;
+      --rev-text:    #7F1D1D;
+      --teal-600:    #0F766E;
+      --blue-700:    #1D4ED8;
+      --purple-700:  #6D28D9;
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: "Times New Roman", Times, Georgia, serif;
+      background: linear-gradient(180deg, #EDF6F0 0%, #F7FAF8 100%);
+      color: var(--ink-900);
+      line-height: 1.55;
+      font-size: 16px;
+    }
+    button, input, select, textarea, table, th, td {
+      font-family: "Times New Roman", Times, Georgia, serif;
+    }
+    svg text {
+      font-family: "Times New Roman", Times, Georgia, serif;
+    }
+
+    /* Sticky Top Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: linear-gradient(90deg, var(--emerald-950) 0%, var(--emerald-900) 60%, #144B38 100%);
+      color: #FFFFFF;
+      border-bottom: 3.5px solid var(--gold-500);
+      box-shadow: 0 4px 16px rgba(11, 46, 34, 0.22);
+    }
+    .topbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 10px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .brand-kicker {
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: #FDE68A;
+      font-weight: 700;
+    }
+    .brand-title {
+      font-size: 18px;
+      font-weight: 700;
+      margin: 1px 0 0;
+      line-height: 1.25;
+    }
+    .hud-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .hud-pill {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 13.5px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .hud-pill.score-pill {
+      background: #FEF3C7;
+      color: #78350F;
+      border-color: #F59E0B;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1180px;
+      margin: 18px auto 60px;
+      padding: 0 16px;
+    }
+
+    /* Hero Banner */
+    .hero-card {
+      background: linear-gradient(135deg, var(--emerald-900) 0%, var(--emerald-700) 100%);
+      color: #FFFFFF;
+      border-radius: 16px;
+      padding: 24px 26px;
+      margin-bottom: 18px;
+      border-bottom: 4px solid var(--gold-500);
+      box-shadow: 0 10px 24px rgba(15, 61, 46, 0.14);
+    }
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+      align-items: flex-start;
+    }
+    .hero-kicker {
+      font-size: 12.5px;
+      text-transform: uppercase;
+      letter-spacing: 1.4px;
+      color: #FDE68A;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .hero-h1 {
+      margin: 0 0 6px;
+      font-size: 26px;
+      line-height: 1.22;
+    }
+    .hero-sub {
+      margin: 0;
+      font-size: 15.5px;
+      color: #E2F4EC;
+    }
+    .hero-thai {
+      margin: 6px 0 0;
+      font-size: 15px;
+      color: #FEF3C7;
+      font-style: italic;
+    }
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(110px, 1fr));
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .stat-box {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 10px;
+      padding: 10px 12px;
+      text-align: center;
+    }
+    .stat-num {
+      font-size: 21px;
+      font-weight: 700;
+      color: #FFFFFF;
+      line-height: 1.15;
+    }
+    .stat-lbl {
+      font-size: 12.5px;
+      color: #D7EFE3;
+      margin-top: 2px;
+    }
+
+    /* Control Bar */
+    .controls-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+      box-shadow: 0 3px 10px rgba(15, 61, 46, 0.05);
+    }
+    .toolbar-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .search-wrap {
+      position: relative;
+      flex: 1 1 260px;
+      max-width: 440px;
+    }
+    .search-input {
+      width: 100%;
+      padding: 8px 34px 8px 12px;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      font-size: 15px;
+      background: var(--emerald-50);
+      color: var(--ink-900);
+    }
+    .search-input:focus {
+      outline: none;
+      border-color: var(--emerald-700);
+      background: #FFFFFF;
+    }
+    .search-clear {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: transparent;
+      border: none;
+      color: var(--ink-500);
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      display: none;
+    }
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .btn {
+      font-size: 14px;
+      font-weight: 700;
+      padding: 7px 13px;
+      border-radius: 8px;
+      border: 1.5px solid transparent;
+      cursor: pointer;
+      transition: all 0.14s ease;
+      white-space: nowrap;
+    }
+    .btn:hover { opacity: 0.92; transform: translateY(-1px); }
+    .btn-emerald { background: var(--emerald-700); color: #FFFFFF; }
+    .btn-emerald-outline { background: #FFFFFF; color: var(--emerald-900); border-color: var(--emerald-700); }
+    .btn-gold { background: var(--gold-600); color: #FFFFFF; }
+    .btn-gold-active { background: var(--gold-100); color: var(--gold-700); border-color: var(--gold-500); }
+    .btn-dark { background: var(--emerald-900); color: #FFFFFF; }
+    .btn-danger-outline { background: #FFFFFF; color: var(--rev-text); border-color: #FCA5A5; }
+
+    /* Navigation Tabs */
+    .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding-top: 10px;
+      border-top: 1px solid #E3EFE8;
+    }
+    .tab-btn {
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: var(--emerald-50);
+      color: var(--emerald-900);
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    .tab-btn:hover {
+      border-color: var(--emerald-700);
+      background: var(--emerald-100);
+    }
+    .tab-btn.active {
+      background: var(--emerald-900);
+      color: #FFFFFF;
+      border-color: var(--emerald-900);
+      box-shadow: 0 2px 6px rgba(15, 61, 46, 0.2);
+    }
+    .tab-btn.tab-summary {
+      border-color: #F59E0B;
+      background: var(--gold-50);
+      color: var(--gold-700);
+    }
+    .tab-btn.tab-summary.active {
+      background: var(--gold-600);
+      color: #FFFFFF;
+      border-color: var(--gold-600);
+    }
+
+    /* Lesson Card */
+    .lesson-block {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      margin-bottom: 24px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(15, 61, 46, 0.06);
+    }
+    .lesson-header {
+      background: linear-gradient(90deg, var(--emerald-900) 0%, #175840 100%);
+      color: #FFFFFF;
+      padding: 16px 22px;
+      border-bottom: 3px solid var(--gold-500);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .lesson-code {
+      display: inline-block;
+      background: var(--gold-500);
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      letter-spacing: 0.6px;
+      margin-bottom: 4px;
+    }
+    .lesson-title {
+      margin: 0;
+      font-size: 21px;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+    .lesson-thai {
+      margin: 3px 0 0;
+      font-size: 14.5px;
+      color: #FDE68A;
+    }
+    .lesson-meta-right {
+      text-align: right;
+      min-width: 170px;
+    }
+    .page-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .lesson-prog-text {
+      font-size: 13px;
+      color: #D7EFE3;
+      margin-bottom: 4px;
+    }
+    .prog-track {
+      width: 170px;
+      height: 7px;
+      background: rgba(255, 255, 255, 0.22);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-left: auto;
+    }
+    .prog-fill {
+      height: 100%;
+      background: #FBBF24;
+      width: 0%;
+      transition: width 0.25s ease;
+    }
+
+    .lesson-body {
+      padding: 20px 22px 22px;
+    }
+
+    /* Visual Concept Box */
+    .diagram-card {
+      background: linear-gradient(180deg, #F7FBF9 0%, #FFFFFF 100%);
+      border: 1.5px solid #BFE0CE;
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 20px;
+    }
+    .diagram-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px dashed #BFE0CE;
+    }
+    .diagram-title {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--emerald-900);
+    }
+    .diagram-tag {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--gold-700);
+      background: var(--gold-100);
+      border: 1px solid #FCD34D;
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+    .svg-wrap {
+      width: 100%;
+      overflow-x: auto;
+      text-align: center;
+    }
+    .svg-wrap svg {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+
+    /* Page Divider & Section Headers */
+    .page-divider {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 22px 0 12px;
+    }
+    .page-divider:first-of-type { margin-top: 4px; }
+    .page-pill {
+      background: var(--emerald-900);
+      color: #FFFFFF;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 3px 11px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .page-line {
+      flex: 1;
+      height: 1.5px;
+      background: linear-gradient(90deg, var(--border), transparent);
+    }
+
+    .sec-box {
+      border: 1px solid #DCE9E1;
+      border-radius: 12px;
+      padding: 15px 16px;
+      margin-bottom: 16px;
+      background: #FFFFFF;
+    }
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .sec-title {
+      font-size: 17.5px;
+      font-weight: 700;
+      color: var(--emerald-900);
+      margin: 0;
+    }
+    .sec-thai {
+      font-size: 14px;
+      color: var(--emerald-700);
+      font-style: italic;
+    }
+    .sec-dir {
+      font-size: 14.5px;
+      color: var(--ink-700);
+      margin: 0 0 10px;
+      padding: 7px 11px;
+      background: var(--emerald-50);
+      border-left: 3.5px solid var(--emerald-700);
+      border-radius: 0 6px 6px 0;
+    }
+    .word-bank {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      background: var(--gold-50);
+      border: 1px solid #FDE68A;
+      border-radius: 8px;
+      padding: 8px 12px;
+      margin-bottom: 12px;
+      font-size: 14px;
+    }
+    .wb-label {
+      font-weight: 700;
+      color: var(--gold-700);
+      margin-right: 4px;
+    }
+    .wb-chip {
+      background: #FFFFFF;
+      border: 1px solid #F59E0B;
+      color: var(--ink-900);
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 13.5px;
+    }
+
+    /* Tables */
+    .tbl-scroll {
+      width: 100%;
+      overflow-x: auto;
+    }
+    table.ak-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 15px;
+    }
+    table.ak-table th {
+      background: #E9F4EE;
+      color: var(--emerald-900);
+      font-weight: 700;
+      text-align: left;
+      padding: 9px 10px;
+      border: 1px solid var(--border);
+      font-size: 14.5px;
+    }
+    table.ak-table td {
+      padding: 9px 10px;
+      border: 1px solid #DCE9E1;
+      vertical-align: top;
+    }
+    table.ak-table tr:nth-child(even) td {
+      background: #FAFDFB;
+    }
+    table.ak-table tr.row-correct td {
+      background: #F0FDF4 !important;
+    }
+    table.ak-table tr.row-review td {
+      background: #FEF2F2 !important;
+    }
+    .num-col {
+      width: 44px;
+      text-align: center;
+      font-weight: 700;
+      color: var(--emerald-900);
+    }
+    .grade-col {
+      width: 118px;
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    /* Answer Pill & Self-Test Masking */
+    .ans-pill {
+      display: inline-block;
+      background: #FEF2F2;
+      color: #B91C1C;
+      border: 1px solid #FECACA;
+      padding: 2px 9px;
+      border-radius: 6px;
+      font-weight: 700;
+      line-height: 1.4;
+      transition: all 0.15s ease;
+    }
+    .ans-pill.ans-long {
+      display: block;
+      background: #FFF7ED;
+      color: #9A3412;
+      border: 1px solid #FED7AA;
+      padding: 7px 11px;
+      font-weight: 400;
+    }
+    .ans-pill.ans-long strong {
+      color: #9A3412;
+    }
+    body.self-test-on .ans-pill:not(.revealed) {
+      color: transparent !important;
+      background: #E2ECE6 !important;
+      border: 1.5px dashed #1B6B4A !important;
+      cursor: pointer;
+      user-select: none;
+      position: relative;
+      min-width: 96px;
+      text-align: center;
+    }
+    body.self-test-on .ans-pill:not(.revealed) * {
+      color: transparent !important;
+    }
+    body.self-test-on .ans-pill:not(.revealed)::after {
+      content: "Click to Reveal";
+      color: #0F3D2E;
+      font-size: 12.5px;
+      font-weight: 700;
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .thai-note {
+      display: block;
+      font-size: 13.5px;
+      color: var(--ink-500);
+      margin-top: 3px;
+    }
+    .teacher-note {
+      display: block;
+      margin-top: 6px;
+      padding: 5px 9px;
+      background: #EFF6FF;
+      border-left: 3px solid #2563EB;
+      color: #1E3A8A;
+      font-size: 13px;
+      border-radius: 0 5px 5px 0;
+    }
+    .ul-word {
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 2px;
+      font-weight: 700;
+      color: var(--emerald-900);
+    }
+    .mc-opts {
+      margin: 4px 0 0;
+      padding-left: 16px;
+      font-size: 14px;
+      color: var(--ink-700);
+    }
+    .mc-opts li {
+      margin-bottom: 1px;
+    }
+
+    /* Self-Grading Buttons */
+    .grade-btns {
+      display: inline-flex;
+      gap: 4px;
+      align-items: center;
+    }
+    .g-btn {
+      padding: 4px 8px;
+      border-radius: 6px;
+      border: 1.5px solid #CBD5E1;
+      background: #FFFFFF;
+      color: var(--ink-700);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.12s ease;
+    }
+    .g-btn:hover { border-color: var(--emerald-700); }
+    .g-btn.active-ok {
+      background: var(--ok-border);
+      border-color: var(--ok-border);
+      color: #FFFFFF;
+    }
+    .g-btn.active-rev {
+      background: var(--rev-border);
+      border-color: var(--rev-border);
+      color: #FFFFFF;
+    }
+
+    /* Thai toggle */
+    body.hide-thai .thai-text,
+    body.hide-thai .thai-note,
+    body.hide-thai .hero-thai,
+    body.hide-thai .lesson-thai,
+    body.hide-thai .sec-thai {
+      display: none !important;
+    }
+
+    /* Glossary & Summary Panels */
+    .panel-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      margin-bottom: 22px;
+      box-shadow: 0 4px 16px rgba(15, 61, 46, 0.06);
+    }
+    .panel-h2 {
+      margin: 0 0 8px;
+      font-size: 22px;
+      color: var(--emerald-900);
+      border-bottom: 2px solid var(--emerald-100);
+      padding-bottom: 8px;
+    }
+    .gloss-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 12px 0 16px;
+    }
+    .g-filter {
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: var(--emerald-50);
+      color: var(--emerald-900);
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .g-filter.active {
+      background: var(--emerald-700);
+      color: #FFFFFF;
+      border-color: var(--emerald-700);
+    }
+    .gloss-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 12px;
+    }
+    .gloss-card {
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--emerald-700);
+      border-radius: 10px;
+      padding: 12px 14px;
+      background: #FAFDFB;
+    }
+    .gloss-en {
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--emerald-900);
+    }
+    .gloss-th {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--gold-700);
+      margin-bottom: 4px;
+    }
+    .gloss-def {
+      font-size: 14px;
+      color: var(--ink-700);
+      margin: 0;
+    }
+    .gloss-tag {
+      display: inline-block;
+      margin-top: 6px;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 1px 8px;
+      border-radius: 999px;
+      background: var(--emerald-100);
+      color: var(--emerald-900);
+    }
+
+    /* Summary Grid & Chart */
+    .meta-inputs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .meta-field label {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--emerald-900);
+      margin-bottom: 4px;
+    }
+    .meta-field input {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      font-size: 15px;
+      background: var(--emerald-50);
+    }
+    .summary-kpis {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .kpi-box {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      text-align: center;
+      background: #FAFDFB;
+    }
+    .kpi-val {
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--emerald-900);
+    }
+    .kpi-lbl {
+      font-size: 13.5px;
+      color: var(--ink-500);
+      margin-top: 2px;
+    }
+    .chart-wrap {
+      position: relative;
+      height: 290px;
+      width: 100%;
+      margin: 14px 0 20px;
+      padding: 10px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: #FFFFFF;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(11, 46, 34, 0.55);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+      padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-box {
+      background: #FFFFFF;
+      border-radius: 14px;
+      max-width: 420px;
+      width: 100%;
+      padding: 22px;
+      border-top: 4px solid var(--rev-border);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+    }
+    .modal-title {
+      margin: 0 0 8px;
+      font-size: 19px;
+      color: var(--ink-900);
+    }
+    .modal-body {
+      margin: 0 0 16px;
+      font-size: 15px;
+      color: var(--ink-700);
+    }
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--emerald-950);
+      color: #FFFFFF;
+      padding: 10px 16px;
+      border-radius: 10px;
+      border-left: 4px solid var(--gold-500);
+      font-size: 14px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+      z-index: 90;
+      display: none;
+    }
+    .toast.show { display: block; }
+
+    .hidden-view { display: none !important; }
+    .empty-msg {
+      padding: 24px;
+      text-align: center;
+      color: var(--ink-500);
+      font-style: italic;
+      background: #FFFFFF;
+      border: 1px dashed var(--border);
+      border-radius: 12px;
+    }
+
+    footer.app-footer {
+      text-align: center;
+      font-size: 13.5px;
+      color: var(--ink-500);
+      margin-top: 30px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 720px) {
+      .hero-stats { grid-template-columns: repeat(2, 1fr); }
+      .lesson-meta-right { text-align: left; }
+      .prog-track { margin-left: 0; }
+      .grade-col { width: 96px; }
+    }
+
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #FFFFFF !important; font-size: 12pt; }
+      .lesson-block, .panel-card { box-shadow: none !important; break-inside: avoid-page; }
+      .ans-pill { color: #9A3412 !important; background: #FFF7ED !important; }
+      body.self-test-on .ans-pill::after { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Top Bar -->
+  <header class="topbar no-print">
+    <div class="topbar-inner">
+      <div>
+        <div class="brand-kicker">Chalermkwansatree School · SMBP 1.4 · Grade 7 Bilingual Science</div>
+        <div class="brand-title">NeoScience Level 3 · Module 4 (Lessons 1–7) Workbook Answer Key</div>
+      </div>
+      <div class="hud-row">
+        <div class="hud-pill">Checked: <span id="hudChecked">0</span> / <span id="hudTotal">148</span></div>
+        <div class="hud-pill">Correct: <span id="hudCorrect">0</span></div>
+        <div class="hud-pill score-pill">Accuracy: <span id="hudAccuracy">—</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Hero Banner -->
+    <section class="hero-card">
+      <div class="hero-top">
+        <div>
+          <div class="hero-kicker">Official Student Self-Grading Edition · Pages 74–87 · Instructor: MD Showket Hasan</div>
+          <h1 class="hero-h1">Module 4: Plant Reproduction, Propagation, Energy &amp; Nutrients</h1>
+          <p class="hero-sub">Cross-check your handwritten workbook answers across all 7 lessons (Mo4-L1 through Mo4-L7), mark each item Correct (✓) or Revise (✗), and review visual diagrams and Thai bilingual terms.</p>
+          <p class="hero-thai">คู่มือเฉลยแบบฝึกหัดวิทยาศาสตร์ ระดับชั้น ม.1/4 (SMBP 1.4) บทที่ 4 บทเรียนที่ 1–7 (หน้า 74–87) สำหรับตรวจคำตอบและประเมินตนเอง</p>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-box">
+          <div class="stat-num">7 Lessons</div>
+          <div class="stat-lbl">Mo4-L1 to Mo4-L7</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">14 Pages</div>
+          <div class="stat-lbl">Workbook pp. 74–87</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num" id="heroTotalItems">148 Items</div>
+          <div class="stat-lbl">Self-Gradable Keys</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">7 Diagrams</div>
+          <div class="stat-lbl">Tables, Cycles &amp; Venn</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Controls & Navigation -->
+    <section class="controls-panel no-print">
+      <div class="toolbar-row">
+        <div class="search-wrap">
+          <input id="searchInput" class="search-input" type="text" placeholder="Search workbook question, answer, or Thai/English term..." />
+          <button id="searchClearBtn" class="search-clear" type="button" title="Clear search">&times;</button>
+        </div>
+        <div class="btn-group">
+          <button id="selfTestBtn" class="btn btn-emerald-outline" type="button">Self-Test Mode: OFF</button>
+          <button id="revealAllBtn" class="btn btn-gold" type="button">Reveal All</button>
+          <button id="thaiToggleBtn" class="btn btn-emerald" type="button">Thai Bilingual: ON</button>
+          <button id="printBtn" class="btn btn-dark" type="button">Print / Save PDF</button>
+          <button id="resetBtn" class="btn btn-danger-outline" type="button">Reset Grades</button>
+        </div>
+      </div>
+      <nav class="nav-tabs" id="navTabs" aria-label="Lesson Navigation"></nav>
+    </section>
+
+    <!-- Main Lessons View -->
+    <div id="lessonsContainer"></div>
+
+    <!-- Glossary View -->
+    <section id="glossaryView" class="panel-card hidden-view">
+      <h2 class="panel-h2">Bilingual Scientific Glossary (EN–TH) · คำศัพท์วิทยาศาสตร์สองภาษา บทที่ 4</h2>
+      <p style="margin:0 0 8px;color:var(--ink-700);font-size:15px;">Filter core Module 4 vocabulary by topic or use the top search bar to find any term instantly.</p>
+      <div class="gloss-filters" id="glossFilters"></div>
+      <div class="gloss-grid" id="glossGrid"></div>
+    </section>
+
+    <!-- Self-Grade Summary View -->
+    <section id="summaryView" class="panel-card hidden-view">
+      <h2 class="panel-h2">Student Self-Grading Report · รายงานผลการตรวจแบบฝึกหัดด้วยตนเอง</h2>
+      <p style="margin:0 0 14px;color:var(--ink-700);font-size:15px;">Enter your details below, inspect your accuracy across Lessons 1–7, and print or save this page as PDF for your study portfolio.</p>
+      <div class="meta-inputs">
+        <div class="meta-field">
+          <label for="stuName">Student Full Name (ชื่อ-สกุล)</label>
+          <input id="stuName" type="text" placeholder="e.g., Pitchaya Srisuk" />
+        </div>
+        <div class="meta-field">
+          <label for="stuNo">Student Number (เลขที่)</label>
+          <input id="stuNo" type="text" placeholder="e.g., No. 12" />
+        </div>
+        <div class="meta-field">
+          <label for="stuClass">Class / Program (ห้องเรียน)</label>
+          <input id="stuClass" type="text" value="M. 1/4 (Grade 7 SMBP 1.4)" />
+        </div>
+      </div>
+
+      <div class="summary-kpis">
+        <div class="kpi-box">
+          <div class="kpi-val" id="sumChecked">0 / 148</div>
+          <div class="kpi-lbl">Items Cross-Checked</div>
+        </div>
+        <div class="kpi-box" style="border-color:#86EFAC;background:#F0FDF4;">
+          <div class="kpi-val" style="color:#15803D;" id="sumCorrect">0</div>
+          <div class="kpi-lbl">Marked Correct (✓)</div>
+        </div>
+        <div class="kpi-box" style="border-color:#FCA5A5;background:#FEF2F2;">
+          <div class="kpi-val" style="color:#B91C1C;" id="sumReview">0</div>
+          <div class="kpi-lbl">Marked Revise (✗)</div>
+        </div>
+        <div class="kpi-box" style="border-color:#FCD34D;background:#FFFBEB;">
+          <div class="kpi-val" style="color:#9A4D0C;" id="sumAccuracy">—</div>
+          <div class="kpi-lbl">Overall Accuracy</div>
+        </div>
+      </div>
+
+      <div class="chart-wrap">
+        <canvas id="summaryChart"></canvas>
+      </div>
+
+      <h3 style="margin:16px 0 8px;color:var(--emerald-900);font-size:18px;">Lesson-by-Lesson Breakdown (pp. 74–87)</h3>
+      <div class="tbl-scroll">
+        <table class="ak-table">
+          <thead>
+            <tr>
+              <th>Lesson</th>
+              <th>Topic</th>
+              <th>Pages</th>
+              <th style="text-align:center;">Checked</th>
+              <th style="text-align:center;">Correct (✓)</th>
+              <th style="text-align:center;">Revise (✗)</th>
+              <th style="text-align:center;">Accuracy</th>
+            </tr>
+          </thead>
+          <tbody id="summaryTableBody"></tbody>
+        </table>
+      </div>
+
+      <h3 style="margin:20px 0 8px;color:#991B1B;font-size:18px;">Items Flagged for Revision (รายการที่ต้องทบทวน)</h3>
+      <div id="revisionList"></div>
+    </section>
+
+    <footer class="app-footer">
+      Chalermkwansatree School · Science Mathematics Bilingual Program (SMBP 1.4) · Grade 7 · NeoScience Level 3 Module 4 (Lessons 1–7, pp. 74–87) · Prepared by MD Showket Hasan
+    </footer>
+  </main>
+
+  <!-- In-page Reset Confirmation Modal -->
+  <div id="resetModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="resetModalTitle">
+    <div class="modal-box">
+      <h3 id="resetModalTitle" class="modal-title">Reset All Self-Grading Marks?</h3>
+      <p class="modal-body">This will clear all Correct (✓) and Revise (✗) marks across Lessons 1–7 so you can start a fresh self-check. Your student name and class will be kept.</p>
+      <div class="modal-actions">
+        <button id="cancelResetBtn" class="btn btn-emerald-outline" type="button">Cancel</button>
+        <button id="confirmResetBtn" class="btn btn-danger-outline" style="background:#DC2626;color:#FFFFFF;border-color:#DC2626;" type="button">Yes, Reset Marks</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  const STORAGE_KEY = "smbp14_m4_l1_l7_ak_v1";
+
+  /* ==================== CUSTOM INLINE SVG DIAGRAMS ==================== */
+  const DIAGRAMS = {
+    L1: {
+      title: "Visual Concept Map: Flower Anatomy & Plant Reproduction Modes",
+      tag: "Mo4-L1 Diagram · pp. 74–75",
+      svg: `<svg viewBox="0 0 860 270" width="860" height="270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Flower Anatomy and Reproduction Comparison">
+        <rect x="4" y="4" width="852" height="262" rx="12" fill="#FFFFFF" stroke="#BFE0CE" stroke-width="1.5"/>
+        <!-- Left Panel: Flower Cross-Section -->
+        <rect x="16" y="16" width="440" height="238" rx="10" fill="#F4FAF6" stroke="#CFE0D6"/>
+        <text x="236" y="38" text-anchor="middle" font-size="15" font-weight="bold" fill="#0F3D2E">Main Reproductive Structures of a Flower (โครงสร้างดอกไม้)</text>
+        <!-- Petals -->
+        <ellipse cx="185" cy="128" rx="46" ry="26" transform="rotate(-35 185 128)" fill="#FDE68A" stroke="#D97706" stroke-width="1.8"/>
+        <ellipse cx="287" cy="128" rx="46" ry="26" transform="rotate(35 287 128)" fill="#FDE68A" stroke="#D97706" stroke-width="1.8"/>
+        <ellipse cx="176" cy="164" rx="44" ry="22" transform="rotate(15 176 164)" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+        <ellipse cx="296" cy="164" rx="44" ry="22" transform="rotate(-15 296 164)" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+        <!-- Sepals & Stem -->
+        <path d="M236 205 L236 244" stroke="#15803D" stroke-width="8" stroke-linecap="round"/>
+        <path d="M236 206 Q200 218 175 198 Q208 194 236 200 Z" fill="#22C55E" stroke="#14532D" stroke-width="1.4"/>
+        <path d="M236 206 Q272 218 297 198 Q264 194 236 200 Z" fill="#22C55E" stroke="#14532D" stroke-width="1.4"/>
+        <!-- Stamens (Male) -->
+        <path d="M216 190 Q204 140 198 104" fill="none" stroke="#92400E" stroke-width="3"/>
+        <ellipse cx="197" cy="98" rx="10" ry="6" fill="#F59E0B" stroke="#78350F" stroke-width="1.5"/>
+        <path d="M256 190 Q268 140 274 104" fill="none" stroke="#92400E" stroke-width="3"/>
+        <ellipse cx="275" cy="98" rx="10" ry="6" fill="#F59E0B" stroke="#78350F" stroke-width="1.5"/>
+        <!-- Pistil (Female) -->
+        <path d="M228 158 C215 168 214 198 236 202 C258 198 257 168 244 158 L242 94 L249 85 C249 78 223 78 223 85 L230 94 Z" fill="#86EFAC" stroke="#14532D" stroke-width="2"/>
+        <circle cx="236" cy="182" r="7" fill="#FFFFFF" stroke="#14532D" stroke-width="1.5"/>
+        <circle cx="236" cy="182" r="3" fill="#15803D"/>
+        <!-- Callout Lines & Labels -->
+        <line x1="192" y1="96" x2="128" y2="76" stroke="#9A4D0C" stroke-width="1.3"/>
+        <text x="122" y="74" text-anchor="end" font-size="13" font-weight="bold" fill="#9A4D0C">Stamen (เกสรเพศผู้)</text>
+        <text x="122" y="89" text-anchor="end" font-size="11.5" fill="#475569">Male organ · makes pollen</text>
+
+        <line x1="248" y1="84" x2="328" y2="72" stroke="#14532D" stroke-width="1.3"/>
+        <text x="334" y="72" text-anchor="start" font-size="13" font-weight="bold" fill="#14532D">Pistil (เกสรเพศเมีย)</text>
+        <text x="334" y="87" text-anchor="start" font-size="11.5" fill="#475569">Stigma → Style → Ovary</text>
+
+        <line x1="244" y1="182" x2="330" y2="182" stroke="#14532D" stroke-width="1.3"/>
+        <text x="335" y="180" text-anchor="start" font-size="12.5" font-weight="bold" fill="#0F3D2E">Ovary &amp; Ovule</text>
+        <text x="335" y="195" text-anchor="start" font-size="11" fill="#475569">รังไข่ (→ ผล) &amp; ออวุล (→ เมล็ด)</text>
+
+        <line x1="156" y1="138" x2="112" y2="148" stroke="#B45309" stroke-width="1.2"/>
+        <text x="108" y="146" text-anchor="end" font-size="12.5" font-weight="bold" fill="#B45309">Petal (กลีบดอก)</text>
+        <text x="108" y="160" text-anchor="end" font-size="11" fill="#475569">Attracts pollinators</text>
+
+        <line x1="184" y1="205" x2="122" y2="220" stroke="#15803D" stroke-width="1.2"/>
+        <text x="118" y="220" text-anchor="end" font-size="12.5" font-weight="bold" fill="#15803D">Sepal (กลีบเลี้ยง)</text>
+        <text x="118" y="234" text-anchor="end" font-size="11" fill="#475569">Protects flower bud</text>
+
+        <!-- Right Panel: Asexual vs Sexual -->
+        <rect x="470" y="16" width="374" height="112" rx="10" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.5"/>
+        <text x="486" y="39" font-size="14.5" font-weight="bold" fill="#9A4D0C">Asexual Reproduction (A · แบบไม่อาศัยเพศ)</text>
+        <text x="486" y="60" font-size="13" fill="#18221D">• Only 1 parent organism (leaf, stem, or root part)</text>
+        <text x="486" y="80" font-size="13" fill="#18221D">• No seeds &amp; no fertilization (sperm + egg do not join)</text>
+        <text x="486" y="100" font-size="13" fill="#18221D">• Offspring are genetically IDENTICAL clones (เหมือนพ่อแม่ 100%)</text>
+        <text x="486" y="118" font-size="12" fill="#9A4D0C">Used by farmers &amp; florists to multiply desired traits.</text>
+
+        <rect x="470" y="140" width="374" height="114" rx="10" fill="#E6F4EC" stroke="#86EFAC" stroke-width="1.5"/>
+        <text x="486" y="163" font-size="14.5" font-weight="bold" fill="#0F3D2E">Sexual Reproduction (S · แบบอาศัยเพศ)</text>
+        <text x="486" y="184" font-size="13" fill="#18221D">• Involves male (sperm) and female (egg) sex cells</text>
+        <text x="486" y="204" font-size="13" fill="#18221D">• Fertilization combines genetic material from both cells</text>
+        <text x="486" y="224" font-size="13" fill="#18221D">• Offspring have DIFFERENT genetic makeup (หลากหลายทางพันธุกรรม)</text>
+        <text x="486" y="242" font-size="12" fill="#0F3D2E">Occurs in BOTH seedless plants (mosses/ferns) &amp; seed plants.</text>
+      </svg>`
+    },
+    L2: {
+      title: "Workbook p. 76 Visual Key: Full Plant Reproductive Cycle (Alternation of Generations & Embryo)",
+      tag: "Mo4-L2 Diagram · pp. 76–77",
+      svg: `<svg viewBox="0 0 860 320" width="860" height="320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Alternation of Generations and Seed Dispersal Cycle">
+        <defs>
+          <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F3D2E"/>
+          </marker>
+          <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#B45309"/>
+          </marker>
+        </defs>
+        <rect x="4" y="4" width="852" height="312" rx="12" fill="#FFFFFF" stroke="#BFE0CE" stroke-width="1.5"/>
+        <!-- Cycle 1 Band -->
+        <rect x="16" y="14" width="828" height="156" rx="10" fill="#FFFBEB" stroke="#FCD34D"/>
+        <text x="430" y="34" text-anchor="middle" font-size="14.5" font-weight="bold" fill="#9A4D0C">GENERATION CYCLE 1 (Alternation of Generations · การสืบพันธุ์แบบสลับ): POLLINATION &amp; FERTILIZATION</text>
+
+        <rect x="28" y="48" width="128" height="58" rx="8" fill="#DCFCE7" stroke="#15803D" stroke-width="1.8"/>
+        <text x="92" y="70" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#14532D">SPOROPHYTE (2n)</text>
+        <text x="92" y="87" text-anchor="middle" font-size="12" fill="#18221D">Diploid Plant</text>
+        <text x="92" y="101" text-anchor="middle" font-size="11" fill="#15803D">สปอโรไฟต์</text>
+
+        <line x1="156" y1="77" x2="196" y2="77" stroke="#0F3D2E" stroke-width="2" marker-end="url(#arrG)"/>
+        <text x="176" y="68" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0F3D2E">Meiosis</text>
+
+        <rect x="200" y="48" width="102" height="58" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.8"/>
+        <text x="251" y="70" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#9A4D0C">SPORES (n)</text>
+        <text x="251" y="87" text-anchor="middle" font-size="12" fill="#18221D">Haploid Cell</text>
+        <text x="251" y="101" text-anchor="middle" font-size="11" fill="#9A4D0C">สปอร์</text>
+
+        <line x1="302" y1="77" x2="342" y2="77" stroke="#0F3D2E" stroke-width="2" marker-end="url(#arrG)"/>
+        <text x="322" y="68" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0F3D2E">Mitosis</text>
+
+        <rect x="346" y="48" width="136" height="58" rx="8" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.8"/>
+        <text x="414" y="70" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#075985">GAMETOPHYTE (n)</text>
+        <text x="414" y="87" text-anchor="middle" font-size="12" fill="#18221D">Produces Gametes</text>
+        <text x="414" y="101" text-anchor="middle" font-size="11" fill="#0369A1">แกมีโทไฟต์ (Sperm &amp; Egg)</text>
+
+        <line x1="482" y1="77" x2="536" y2="77" stroke="#B45309" stroke-width="2" marker-end="url(#arrA)"/>
+        <text x="509" y="64" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#9A4D0C">Pollination &amp;</text>
+        <text x="509" y="92" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#9A4D0C">Fertilization</text>
+
+        <rect x="540" y="48" width="112" height="58" rx="8" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.8"/>
+        <text x="596" y="70" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#9D174D">ZYGOTE (2n)</text>
+        <text x="596" y="87" text-anchor="middle" font-size="12" fill="#18221D">Sperm + Egg</text>
+        <text x="596" y="101" text-anchor="middle" font-size="11" fill="#9D174D">ไซโกต</text>
+
+        <line x1="652" y1="77" x2="684" y2="77" stroke="#B45309" stroke-width="2" marker-end="url(#arrA)"/>
+
+        <rect x="688" y="44" width="144" height="66" rx="8" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.8"/>
+        <text x="760" y="64" text-anchor="middle" font-size="13" font-weight="bold" fill="#9A3412">EMBRYO (2n) &amp; SEED</text>
+        <text x="760" y="80" text-anchor="middle" font-size="11.5" fill="#18221D">Ovule → Seed (เมล็ด)</text>
+        <text x="760" y="96" text-anchor="middle" font-size="11.5" fill="#18221D">Ovary → Fruit (ผล)</text>
+
+        <!-- Summary bar inside cycle 1 -->
+        <rect x="28" y="118" width="804" height="40" rx="6" fill="#FFFFFF" stroke="#FDE68A"/>
+        <text x="430" y="135" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#0F3D2E">Key Rule: Meiosis cuts chromosomes (2n → n) to make Spores; Fertilization joins gametes (n + n → 2n) to form a Zygote → Embryo.</text>
+        <text x="430" y="151" text-anchor="middle" font-size="12" fill="#5A6E64">ไมโอซิสลดโครโมโซมจาก 2n เป็น n สร้างสปอร์ · การปฏิสนธิรวมเซลล์สืบพันธุ์ n + n เป็นไซโกต (2n) พัฒนาเป็นเอ็มบริโอในเมล็ด</text>
+
+        <!-- Cycle 2 Band -->
+        <rect x="16" y="180" width="828" height="126" rx="10" fill="#EFF6FF" stroke="#93C5FD"/>
+        <text x="430" y="200" text-anchor="middle" font-size="14.5" font-weight="bold" fill="#1E3A8A">GENERATION CYCLE 2: SEED DISPERSAL &amp; GERMINATION (การกระจายเมล็ดและการงอก)</text>
+
+        <rect x="36" y="212" width="230" height="44" rx="8" fill="#FFFFFF" stroke="#60A5FA"/>
+        <text x="151" y="230" text-anchor="middle" font-size="13" font-weight="bold" fill="#1E40AF">By Animal (โดยสัตว์)</text>
+        <text x="151" y="246" text-anchor="middle" font-size="11.5" fill="#334155">Eat fruit &amp; pass seeds, or stick to fur</text>
+
+        <rect x="315" y="212" width="230" height="44" rx="8" fill="#FFFFFF" stroke="#60A5FA"/>
+        <text x="430" y="230" text-anchor="middle" font-size="13" font-weight="bold" fill="#1E40AF">By Wind (โดยลม)</text>
+        <text x="430" y="246" text-anchor="middle" font-size="11.5" fill="#334155">Light or winged seeds carried by air</text>
+
+        <rect x="594" y="212" width="230" height="44" rx="8" fill="#FFFFFF" stroke="#60A5FA"/>
+        <text x="709" y="230" text-anchor="middle" font-size="13" font-weight="bold" fill="#1E40AF">By Water (โดยน้ำ)</text>
+        <text x="709" y="246" text-anchor="middle" font-size="11.5" fill="#334155">Floating fruits/seeds carried by currents</text>
+
+        <rect x="180" y="266" width="500" height="32" rx="8" fill="#DCFCE7" stroke="#15803D" stroke-width="1.6"/>
+        <text x="430" y="286" text-anchor="middle" font-size="13" font-weight="bold" fill="#14532D">GERMINATION (การงอก): Under favorable conditions, the Embryo grows into a new Sporophyte (2n)!</text>
+      </svg>`
+    },
+    L3: {
+      title: "Comparative Taxonomy: Seedless Plants vs. Gymnosperms vs. Angiosperms",
+      tag: "Mo4-L3 Diagram · pp. 78–79",
+      svg: `<svg viewBox="0 0 860 215" width="860" height="215" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Comparison of Seedless Plants, Gymnosperms, and Angiosperms">
+        <rect x="4" y="4" width="852" height="207" rx="12" fill="#FFFFFF" stroke="#BFE0CE" stroke-width="1.5"/>
+        <!-- Card 1: Seedless -->
+        <rect x="18" y="18" width="264" height="179" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.8"/>
+        <rect x="18" y="18" width="264" height="36" rx="10" fill="#15803D"/>
+        <text x="150" y="41" text-anchor="middle" font-size="14.5" font-weight="bold" fill="#FFFFFF">1. Seedless Plants (พืชไร้เมล็ด)</text>
+        <text x="32" y="76" font-size="13" font-weight="bold" fill="#14532D">• Examples:</text>
+        <text x="44" y="93" font-size="12.5" fill="#18221D">Mosses (non-vascular), Ferns (fronds)</text>
+        <text x="32" y="114" font-size="13" font-weight="bold" fill="#14532D">• Reproductive Unit:</text>
+        <text x="44" y="131" font-size="12.5" fill="#18221D">Haploid Spores (n) — NO seeds, NO flowers</text>
+        <text x="32" y="152" font-size="13" font-weight="bold" fill="#14532D">• Growth:</text>
+        <text x="44" y="169" font-size="12.5" fill="#18221D">Haploid plants grow by mitosis &amp; cell division</text>
+        <text x="44" y="186" font-size="11.5" fill="#15803D">มอสส์และเฟิร์นสืบพันธุ์ด้วยสปอร์</text>
+
+        <!-- Card 2: Gymnosperms -->
+        <rect x="298" y="18" width="264" height="179" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+        <rect x="298" y="18" width="264" height="36" rx="10" fill="#B45309"/>
+        <text x="430" y="41" text-anchor="middle" font-size="14.5" font-weight="bold" fill="#FFFFFF">2. Gymnosperms (พืชเมล็ดเปลือย)</text>
+        <text x="312" y="76" font-size="13" font-weight="bold" fill="#9A4D0C">• Examples:</text>
+        <text x="324" y="93" font-size="12.5" fill="#18221D">Conifers (Pine, Fir, Cypress)</text>
+        <text x="312" y="114" font-size="13" font-weight="bold" fill="#9A4D0C">• Reproductive Structure:</text>
+        <text x="324" y="131" font-size="12.5" fill="#18221D">Male &amp; female CONES (โคน) — NO flowers</text>
+        <text x="312" y="152" font-size="13" font-weight="bold" fill="#9A4D0C">• Seed Type:</text>
+        <text x="324" y="169" font-size="12.5" fill="#18221D">Naked seeds (NOT surrounded by fruit)</text>
+        <text x="324" y="186" font-size="11.5" fill="#B45309">สร้างเมล็ดในโคน ไม่มีดอกและไม่มีผลห่อหุ้ม</text>
+
+        <!-- Card 3: Angiosperms -->
+        <rect x="578" y="18" width="264" height="179" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+        <rect x="578" y="18" width="264" height="36" rx="10" fill="#1D4ED8"/>
+        <text x="710" y="41" text-anchor="middle" font-size="14.5" font-weight="bold" fill="#FFFFFF">3. Angiosperms (พืชดอก)</text>
+        <text x="592" y="76" font-size="13" font-weight="bold" fill="#1E40AF">• Examples:</text>
+        <text x="604" y="93" font-size="12.5" fill="#18221D">Mango, Apple, Jasmine, Sunflower</text>
+        <text x="592" y="114" font-size="13" font-weight="bold" fill="#1E40AF">• Reproductive Structure:</text>
+        <text x="604" y="131" font-size="12.5" fill="#18221D">FLOWERS (Stamen + Pistil with Ovary)</text>
+        <text x="592" y="152" font-size="13" font-weight="bold" fill="#1E40AF">• Seed Type:</text>
+        <text x="604" y="169" font-size="12.5" fill="#18221D">Seeds enclosed inside a FRUIT (from ovary)</text>
+        <text x="604" y="186" font-size="11.5" fill="#1D4ED8">มีดอกและมีผล (เจริญจากรังไข่) ห่อหุ้มเมล็ด</text>
+      </svg>`
+    },
+    L4: {
+      title: "Five Methods of Asexual Plant Propagation (การขยายพันธุ์พืชแบบไม่อาศัยเพศ 5 วิธี)",
+      tag: "Mo4-L4 Diagram · pp. 80–81",
+      svg: `<svg viewBox="0 0 860 190" width="860" height="190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Five Asexual Plant Propagation Methods">
+        <rect x="4" y="4" width="852" height="182" rx="12" fill="#FFFFFF" stroke="#BFE0CE" stroke-width="1.5"/>
+        <!-- 5 cards -->
+        <rect x="16" y="18" width="158" height="154" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.5"/>
+        <text x="95" y="42" text-anchor="middle" font-size="14" font-weight="bold" fill="#14532D">1. Cutting</text>
+        <text x="95" y="59" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#15803D">(การปักชำ)</text>
+        <text x="95" y="84" text-anchor="middle" font-size="12" fill="#18221D">Cut a stem/leaf/root</text>
+        <text x="95" y="100" text-anchor="middle" font-size="12" fill="#18221D">part and plant it in</text>
+        <text x="95" y="116" text-anchor="middle" font-size="12" fill="#18221D">soil or water.</text>
+        <rect x="28" y="134" width="134" height="26" rx="6" fill="#DCFCE7"/>
+        <text x="95" y="151" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#14532D">Ex: Rose, Sugarcane</text>
+
+        <rect x="184" y="18" width="158" height="154" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+        <text x="263" y="42" text-anchor="middle" font-size="14" font-weight="bold" fill="#9A4D0C">2. Layering</text>
+        <text x="263" y="59" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#B45309">(การตอนกิ่ง/โน้มกิ่ง)</text>
+        <text x="263" y="84" text-anchor="middle" font-size="12" fill="#18221D">Bend branch to soil;</text>
+        <text x="263" y="100" text-anchor="middle" font-size="12" fill="#18221D">grow roots while</text>
+        <text x="263" y="116" text-anchor="middle" font-size="12" fill="#18221D">still attached.</text>
+        <rect x="196" y="134" width="134" height="26" rx="6" fill="#FEF3C7"/>
+        <text x="263" y="151" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#9A4D0C">Ex: Jasmine, Berry</text>
+
+        <rect x="352" y="18" width="158" height="154" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+        <text x="431" y="42" text-anchor="middle" font-size="14" font-weight="bold" fill="#1E40AF">3. Grafting</text>
+        <text x="431" y="59" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1D4ED8">(การต่อกิ่ง)</text>
+        <text x="431" y="84" text-anchor="middle" font-size="12" fill="#18221D">Join parts of TWO</text>
+        <text x="431" y="100" text-anchor="middle" font-size="12" fill="#18221D">plants to grow as</text>
+        <text x="431" y="116" text-anchor="middle" font-size="12" fill="#18221D">one &amp; mix good traits.</text>
+        <rect x="364" y="134" width="134" height="26" rx="6" fill="#DBEAFE"/>
+        <text x="431" y="151" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#1E40AF">Ex: Mango, Apple</text>
+
+        <rect x="520" y="18" width="158" height="154" rx="10" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.5"/>
+        <text x="599" y="42" text-anchor="middle" font-size="14" font-weight="bold" fill="#5B21B6">4. Division</text>
+        <text x="599" y="59" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#6D28D9">(การแยกกอ)</text>
+        <text x="599" y="84" text-anchor="middle" font-size="12" fill="#18221D">Split one big plant</text>
+        <text x="599" y="100" text-anchor="middle" font-size="12" fill="#18221D">into smaller rooted</text>
+        <text x="599" y="116" text-anchor="middle" font-size="12" fill="#18221D">plants.</text>
+        <rect x="532" y="134" width="134" height="26" rx="6" fill="#EDE9FE"/>
+        <text x="599" y="151" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#5B21B6">Ex: Ginger, Fern</text>
+
+        <rect x="688" y="18" width="156" height="154" rx="10" fill="#FDF2F8" stroke="#DB2777" stroke-width="1.5"/>
+        <text x="766" y="42" text-anchor="middle" font-size="14" font-weight="bold" fill="#9D174D">5. Tissue Culture</text>
+        <text x="766" y="59" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#BE185D">(เพาะเลี้ยงเนื้อเยื่อ)</text>
+        <text x="766" y="84" text-anchor="middle" font-size="12" fill="#18221D">Grow tiny plant part</text>
+        <text x="766" y="100" text-anchor="middle" font-size="12" fill="#18221D">in nutrient jelly in a</text>
+        <text x="766" y="116" text-anchor="middle" font-size="12" fill="#18221D">clean lab (disease-free).</text>
+        <rect x="700" y="134" width="132" height="26" rx="6" fill="#FCE7F3"/>
+        <text x="766" y="151" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#9D174D">Ex: Rare Orchids</text>
+      </svg>`
+    },
+    L5: {
+      title: "Photosynthesis in Chloroplasts & Vascular Tissue Transport (Xylem vs. Phloem)",
+      tag: "Mo4-L5 Diagram · pp. 82–83",
+      svg: `<svg viewBox="0 0 860 225" width="860" height="225" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Photosynthesis and Xylem Phloem Transport">
+        <defs>
+          <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D4ED8"/>
+          </marker>
+          <marker id="arrO" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#C2410C"/>
+          </marker>
+        </defs>
+        <rect x="4" y="4" width="852" height="217" rx="12" fill="#FFFFFF" stroke="#BFE0CE" stroke-width="1.5"/>
+        <!-- Left: Photosynthesis -->
+        <rect x="18" y="18" width="490" height="189" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.6"/>
+        <text x="263" y="40" text-anchor="middle" font-size="15" font-weight="bold" fill="#14532D">Photosynthesis (การสังเคราะห์ด้วยแสง) · Occurs in Chloroplasts</text>
+
+        <rect x="34" y="58" width="150" height="86" rx="8" fill="#FEF3C7" stroke="#D97706"/>
+        <text x="109" y="79" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#9A4D0C">REACTANTS (สารตั้งต้น)</text>
+        <text x="109" y="99" text-anchor="middle" font-size="12.5" fill="#18221D">• Light Energy (แสง)</text>
+        <text x="109" y="116" text-anchor="middle" font-size="12.5" fill="#18221D">• Water (H₂O · น้ำ)</text>
+        <text x="109" y="133" text-anchor="middle" font-size="12.5" fill="#18221D">• Carbon Dioxide (CO₂)</text>
+
+        <ellipse cx="263" cy="101" rx="56" ry="38" fill="#15803D" stroke="#0F3D2E" stroke-width="2"/>
+        <text x="263" y="97" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Chloroplast</text>
+        <text x="263" y="114" text-anchor="middle" font-size="11.5" fill="#FEF3C7">Chlorophyll absorbs</text>
+        <text x="263" y="128" text-anchor="middle" font-size="11.5" fill="#FEF3C7">light energy</text>
+
+        <rect x="342" y="58" width="150" height="86" rx="8" fill="#DCFCE7" stroke="#15803D"/>
+        <text x="417" y="79" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#14532D">PRODUCTS (ผลิตภัณฑ์)</text>
+        <text x="417" y="102" text-anchor="middle" font-size="13" font-weight="bold" fill="#18221D">• Glucose (Sugar)</text>
+        <text x="417" y="120" text-anchor="middle" font-size="13" font-weight="bold" fill="#18221D">• Oxygen (O₂)</text>
+        <text x="417" y="136" text-anchor="middle" font-size="11.5" fill="#15803D">กลูโคส (อาหาร) + ออกซิเจน</text>
+
+        <line x1="184" y1="101" x2="205" y2="101" stroke="#0F3D2E" stroke-width="2.2"/>
+        <line x1="319" y1="101" x2="340" y2="101" stroke="#0F3D2E" stroke-width="2.2"/>
+
+        <rect x="34" y="156" width="458" height="38" rx="7" fill="#FFFFFF" stroke="#86EFAC"/>
+        <text x="263" y="179" text-anchor="middle" font-size="13" font-weight="bold" fill="#0F3D2E">3 Survival Functions: MOVE (Vascular Tissue) · MAKE (Photosynthesis) · BREAK (Respiration)</text>
+
+        <!-- Right: Xylem vs Phloem -->
+        <rect x="524" y="18" width="320" height="189" rx="10" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5"/>
+        <text x="684" y="40" text-anchor="middle" font-size="15" font-weight="bold" fill="#0F3D2E">Vascular Tissue (เนื้อเยื่อลำเลียง)</text>
+
+        <!-- Xylem -->
+        <rect x="542" y="56" width="134" height="136" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+        <text x="609" y="76" text-anchor="middle" font-size="14" font-weight="bold" fill="#1D4ED8">XYLEM (ไซเล็ม)</text>
+        <line x1="609" y1="145" x2="609" y2="92" stroke="#1D4ED8" stroke-width="4" marker-end="url(#arrB)"/>
+        <text x="609" y="164" text-anchor="middle" font-size="12" font-weight="bold" fill="#1E3A8A">ONE-WAY UPWARD ↑</text>
+        <text x="609" y="181" text-anchor="middle" font-size="11.5" fill="#334155">Water: Roots → Leaves</text>
+
+        <!-- Phloem -->
+        <rect x="692" y="56" width="134" height="136" rx="8" fill="#FFF7ED" stroke="#EA580C" stroke-width="1.5"/>
+        <text x="759" y="76" text-anchor="middle" font-size="14" font-weight="bold" fill="#C2410C">PHLOEM (โฟลเอ็ม)</text>
+        <line x1="759" y1="145" x2="759" y2="92" stroke="#C2410C" stroke-width="4" marker-start="url(#arrO)" marker-end="url(#arrO)"/>
+        <text x="759" y="164" text-anchor="middle" font-size="12" font-weight="bold" fill="#9A3412">TWO-WAY FLOW ↕</text>
+        <text x="759" y="181" text-anchor="middle" font-size="11.5" fill="#334155">Sugar: Leaves → All Cells</text>
+      </svg>`
+    },
+    L6: {
+      title: "The Coupled Energy Cycle: Photosynthesis ↔ Cellular Respiration & Stomata Gas Exchange",
+      tag: "Mo4-L6 Diagram · pp. 84–85",
+      svg: `<svg viewBox="0 0 860 220" width="860" height="220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Photosynthesis and Cellular Respiration Cycle">
+        <defs>
+          <marker id="arrGr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803D"/>
+          </marker>
+          <marker id="arrRd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#B45309"/>
+          </marker>
+        </defs>
+        <rect x="4" y="4" width="852" height="212" rx="12" fill="#FFFFFF" stroke="#BFE0CE" stroke-width="1.5"/>
+
+        <!-- Chloroplast box -->
+        <rect x="24" y="34" width="248" height="148" rx="12" fill="#DCFCE7" stroke="#15803D" stroke-width="2"/>
+        <text x="148" y="60" text-anchor="middle" font-size="15.5" font-weight="bold" fill="#14532D">PHOTOSYNTHESIS</text>
+        <text x="148" y="78" text-anchor="middle" font-size="12.5" fill="#15803D">(การสังเคราะห์ด้วยแสง)</text>
+        <text x="148" y="102" text-anchor="middle" font-size="13" font-weight="bold" fill="#18221D">Site: Chloroplasts</text>
+        <text x="148" y="122" text-anchor="middle" font-size="12.5" fill="#18221D">Energy Source: Sunlight</text>
+        <text x="148" y="142" text-anchor="middle" font-size="12.5" fill="#18221D">Stores energy in Glucose</text>
+        <text x="148" y="164" text-anchor="middle" font-size="12" font-weight="bold" fill="#14532D">CO₂ + H₂O + Light → C₆H₁₂O₆ + O₂</text>
+
+        <!-- Mitochondria box -->
+        <rect x="588" y="34" width="248" height="148" rx="12" fill="#FFF7ED" stroke="#C2410C" stroke-width="2"/>
+        <text x="712" y="60" text-anchor="middle" font-size="15.5" font-weight="bold" fill="#9A3412">CELLULAR RESPIRATION</text>
+        <text x="712" y="78" text-anchor="middle" font-size="12.5" fill="#C2410C">(การหายใจระดับเซลล์)</text>
+        <text x="712" y="102" text-anchor="middle" font-size="13" font-weight="bold" fill="#18221D">Site: Cytoplasm &amp; Mitochondria</text>
+        <text x="712" y="122" text-anchor="middle" font-size="12.5" fill="#18221D">Breaks down Glucose slowly</text>
+        <text x="712" y="142" text-anchor="middle" font-size="12.5" fill="#18221D">Releases usable ATP energy</text>
+        <text x="712" y="164" text-anchor="middle" font-size="12" font-weight="bold" fill="#9A3412">C₆H₁₂O₆ + O₂ → CO₂ + H₂O + ATP</text>
+
+        <!-- Top arrow -->
+        <path d="M276 68 Q430 22 582 68" fill="none" stroke="#15803D" stroke-width="3" marker-end="url(#arrGr)"/>
+        <rect x="336" y="20" width="188" height="36" rx="8" fill="#F0FDF4" stroke="#16A34A"/>
+        <text x="430" y="36" text-anchor="middle" font-size="13" font-weight="bold" fill="#14532D">Glucose (Sugar) + Oxygen</text>
+        <text x="430" y="50" text-anchor="middle" font-size="11" fill="#15803D">Products of Photo → Reactants of Resp</text>
+
+        <!-- Bottom arrow -->
+        <path d="M584 148 Q430 194 278 148" fill="none" stroke="#B45309" stroke-width="3" marker-end="url(#arrRd)"/>
+        <rect x="328" y="162" width="204" height="36" rx="8" fill="#FFFBEB" stroke="#D97706"/>
+        <text x="430" y="178" text-anchor="middle" font-size="13" font-weight="bold" fill="#9A4D0C">CO₂ + Water + ATP (Energy)</text>
+        <text x="430" y="192" text-anchor="middle" font-size="11" fill="#B45309">Products of Resp → Reactants of Photo</text>
+
+        <!-- Center Stomata Badge -->
+        <rect x="342" y="88" width="176" height="44" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+        <text x="430" y="107" text-anchor="middle" font-size="13" font-weight="bold" fill="#1E40AF">STOMATA (ปากใบ)</text>
+        <text x="430" y="123" text-anchor="middle" font-size="11.5" fill="#334155">CO₂, O₂ &amp; Water Vapor Pass</text>
+      </svg>`
+    },
+    L7: {
+      title: "Workbook p. 86 Visual Key: 3-Way Venn Diagram (N–P–K) & Leaf Deficiency Guide",
+      tag: "Mo4-L7 Diagram · pp. 86–87",
+      svg: `<svg viewBox="0 0 860 330" width="860" height="330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="3-Way Venn Diagram of Nitrogen, Phosphorus, and Potassium">
+        <rect x="4" y="4" width="852" height="322" rx="12" fill="#FFFFFF" stroke="#BFE0CE" stroke-width="1.5"/>
+        <!-- Left: 3-Way Venn Diagram matching p. 86 -->
+        <text x="275" y="28" text-anchor="middle" font-size="15" font-weight="bold" fill="#0F3D2E">3-Way Venn Diagram: Primary Macronutrients (N · P · K) — Workbook p. 86</text>
+
+        <!-- Nitrogen Circle -->
+        <circle cx="205" cy="135" r="96" fill="rgba(34, 197, 94, 0.16)" stroke="#15803D" stroke-width="2.2"/>
+        <!-- Phosphorus Circle -->
+        <circle cx="345" cy="135" r="96" fill="rgba(245, 158, 11, 0.16)" stroke="#B45309" stroke-width="2.2"/>
+        <!-- Potassium Circle -->
+        <circle cx="275" cy="222" r="92" fill="rgba(37, 99, 235, 0.14)" stroke="#1D4ED8" stroke-width="2.2"/>
+
+        <!-- Circle Titles -->
+        <text x="175" y="64" text-anchor="middle" font-size="14.5" font-weight="bold" fill="#14532D">Nitrogen (N)</text>
+        <text x="175" y="79" text-anchor="middle" font-size="11.5" fill="#15803D">ไนโตรเจน</text>
+
+        <text x="375" y="64" text-anchor="middle" font-size="14.5" font-weight="bold" fill="#9A4D0C">Phosphorus (P)</text>
+        <text x="375" y="79" text-anchor="middle" font-size="11.5" fill="#B45309">ฟอสฟอรัส</text>
+
+        <text x="275" y="302" text-anchor="middle" font-size="14.5" font-weight="bold" fill="#1E40AF">Potassium (K · โพแทสเซียม)</text>
+
+        <!-- Nitrogen text -->
+        <text x="168" y="114" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#B91C1C">Part of chlorophyll;</text>
+        <text x="168" y="130" text-anchor="middle" font-size="11.5" fill="#B91C1C">helps make food</text>
+        <text x="168" y="145" text-anchor="middle" font-size="11.5" fill="#B91C1C">from sunlight;</text>
+        <text x="168" y="160" text-anchor="middle" font-size="11.5" fill="#B91C1C">in proteins &amp; DNA.</text>
+
+        <!-- Phosphorus text -->
+        <text x="382" y="114" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#B91C1C">Part of genetic</text>
+        <text x="382" y="130" text-anchor="middle" font-size="11.5" fill="#B91C1C">material; controls</text>
+        <text x="382" y="145" text-anchor="middle" font-size="11.5" fill="#B91C1C">flowering, fruit</text>
+        <text x="382" y="160" text-anchor="middle" font-size="11.5" fill="#B91C1C">setting &amp; seeds.</text>
+
+        <!-- Potassium text -->
+        <text x="275" y="244" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#B91C1C">Helps in water absorption</text>
+        <text x="275" y="259" text-anchor="middle" font-size="11.5" fill="#B91C1C">and transport; controls</text>
+        <text x="275" y="274" text-anchor="middle" font-size="11.5" fill="#B91C1C">opening/closing of stomata.</text>
+
+        <!-- Center Overlap -->
+        <text x="275" y="152" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#991B1B">Essential</text>
+        <text x="275" y="165" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#991B1B">macronutrients</text>
+        <text x="275" y="178" text-anchor="middle" font-size="10.5" fill="#991B1B">needed in large</text>
+        <text x="275" y="191" text-anchor="middle" font-size="10.5" fill="#991B1B">amounts for growth</text>
+        <text x="275" y="204" text-anchor="middle" font-size="10.5" fill="#991B1B">&amp; development</text>
+
+        <!-- Right: Secondary & Deficiency Diagnostics -->
+        <rect x="526" y="38" width="316" height="272" rx="10" fill="#FAFDFB" stroke="#CFE0D6" stroke-width="1.5"/>
+        <text x="684" y="61" text-anchor="middle" font-size="14.5" font-weight="bold" fill="#0F3D2E">Quick Diagnostic Key (หน้า 87)</text>
+
+        <rect x="540" y="74" width="288" height="52" rx="8" fill="#FEF9C3" stroke="#CA8A04"/>
+        <text x="552" y="94" font-size="13" font-weight="bold" fill="#854D0E">Nitrogen (N) Deficiency:</text>
+        <text x="552" y="113" font-size="12" fill="#18221D">Yellow / pale green leaves starting from bottom.</text>
+
+        <rect x="540" y="134" width="288" height="52" rx="8" fill="#ECFDF5" stroke="#16A34A"/>
+        <text x="552" y="154" font-size="13" font-weight="bold" fill="#14532D">Magnesium (Mg) — Part of Chlorophyll:</text>
+        <text x="552" y="173" font-size="12" fill="#18221D">Deficiency = interveinal yellowing with green veins.</text>
+
+        <rect x="540" y="194" width="288" height="50" rx="8" fill="#EFF6FF" stroke="#2563EB"/>
+        <text x="552" y="214" font-size="13" font-weight="bold" fill="#1E40AF">Calcium (Ca):</text>
+        <text x="552" y="232" font-size="12" fill="#18221D">Helps absorb nitrogen &amp; aids seed germination.</text>
+
+        <rect x="540" y="252" width="288" height="46" rx="8" fill="#FFF7ED" stroke="#EA580C"/>
+        <text x="552" y="271" font-size="13" font-weight="bold" fill="#9A3412">Sulphur (S):</text>
+        <text x="552" y="288" font-size="12" fill="#18221D">Needed to give unique smells to plants.</text>
+      </svg>`
+    }
+  };
+
+  /* ==================== GROUNDED WORKBOOK DATA (pp. 74–87, 148 ITEMS) ==================== */
+  const LESSONS = [
+    {
+      id: "L1",
+      code: "Mo4-L1",
+      title: "How Do Plant Types Differ?",
+      thai: "พืชแต่ละประเภทแตกต่างกันอย่างไร? (การสืบพันธุ์ วงจรชีวิต และโครงสร้างดอก)",
+      pages: "Pages 74–75",
+      shortTab: "L1: Plant Types (74–75)",
+      sections: [
+        {
+          page: "Page 74",
+          title: "Mo4-L1: Vocabulary Review",
+          thai: "ทบทวนคำศัพท์ — เติมคำศัพท์หรือความหมายที่หายไป",
+          directions: "Complete the table by writing the missing term or definition.",
+          headers: ["#", "Given Prompt (Definition / Term)", "Official Workbook Answer Key", "Self-Grade"],
+          items: [
+            { id: "L1-V1", num: "1", prompt: "<strong>Term:</strong> Trait", answer: "A characteristic of an organism.", thai: "ลักษณะเฉพาะของสิ่งมีชีวิต" },
+            { id: "L1-V2", num: "2", prompt: "<strong>Definition:</strong> male reproductive organ of a flower", answer: "Stamen", thai: "เกสรเพศผู้" },
+            { id: "L1-V3", num: "3", prompt: "<strong>Term:</strong> Pollination", answer: "The process that occurs when pollen grains land on a female plant structure of the same species.", thai: "การถ่ายเรณู: กระบวนการที่ละอองเรณูตกลงบนโครงสร้างสืบพันธุ์เพศเมียของพืชชนิดเดียวกัน" },
+            { id: "L1-V4", num: "4", prompt: "<strong>Definition:</strong> female reproductive organ of a flower", answer: "Pistil", thai: "เกสรเพศเมีย" },
+            { id: "L1-V5", num: "5", prompt: "<strong>Term:</strong> Dormancy", answer: "A period of no growth.", thai: "ระยะพักตัว: ช่วงเวลาที่พืชหยุดการเจริญเติบโตชั่วคราว" }
+          ]
+        },
+        {
+          page: "Page 74",
+          title: "Mo4-L1: Key Concept Organizer",
+          thai: "ตารางจัดระบบแนวคิดหลัก — แยกแยะการสืบพันธุ์แบบไม่อาศัยเพศ (A) กับแบบอาศัยเพศ (S)",
+          directions: "On the line before each statement, write <strong>A</strong> if the statement describes asexual reproduction or <strong>S</strong> if the statement describes sexual reproduction.",
+          headers: ["#", "Workbook Statement", "Answer (A / S)", "Self-Grade"],
+          items: [
+            { id: "L1-O1", num: "1", prompt: "Some plants don't need seeds to make new plants.", answer: "A (Asexual)", thai: "ไม่อาศัยเพศ — ไม่ต้องใช้เมล็ด" },
+            { id: "L1-O2", num: "2", prompt: "This type of reproduction involves male sex cells and female sex cells.", answer: "S (Sexual)", thai: "อาศัยเพศ — ใช้เซลล์สืบพันธุ์เพศผู้และเพศเมีย" },
+            { id: "L1-O3", num: "3", prompt: "Each sex cell contributes genetic material to the offspring.", answer: "S (Sexual)", thai: "อาศัยเพศ — เซลล์สืบพันธุ์ถ่ายทอดสารพันธุกรรม" },
+            { id: "L1-O4", num: "4", prompt: "This type of reproduction occurs when only one parent organism or part of that organism produces a new organism.", answer: "A (Asexual)", thai: "ไม่อาศัยเพศ — ใช้พ่อหรือแม่เพียงต้นเดียว" },
+            { id: "L1-O5", num: "5", prompt: "The new organism is genetically identical to the parent.", answer: "A (Asexual)", thai: "ไม่อาศัยเพศ — พันธุกรรมเหมือนต้นแม่ทุกประการ" },
+            { id: "L1-O6", num: "6", prompt: "Fertilization occurs when a sperm and an egg join, combining their genetic material.", answer: "S (Sexual)", thai: "อาศัยเพศ — เกิดการปฏิสนธิระหว่างสเปิร์มกับไข่" },
+            { id: "L1-O7", num: "7", prompt: "Farmers and florists often use this type of reproduction to produce multiple plants that have desired traits.", answer: "A (Asexual)", thai: "ไม่อาศัยเพศ — คงลักษณะพันธุ์ดีไว้ได้เหมือนเดิม" },
+            { id: "L1-O8", num: "8", prompt: "This type of reproduction produces individuals that have a different genetic makeup than the parent organism(s).", answer: "S (Sexual)", thai: "อาศัยเพศ — ลูกมีลักษณะทางพันธุกรรมแตกต่างจากพ่อแม่" },
+            { id: "L1-O9", num: "9", prompt: "Seedless plants and seed plants can reproduce in this way.", answer: "S (Sexual)", thai: "อาศัยเพศ — ทั้งพืชไร้เมล็ดและพืชมีเมล็ดทำได้" },
+            { id: "L1-O10", num: "10", prompt: "Some plants can be grown from a leaf, a stem, or another plant part.", answer: "A (Asexual)", thai: "ไม่อาศัยเพศ — ขยายพันธุ์จากใบ ลำต้น หรือส่วนอื่นๆ" }
+          ]
+        },
+        {
+          page: "Page 75",
+          title: "Mo4-L1: Key Concept Check",
+          thai: "ตรวจสอบแนวคิดหลัก — จับคู่คำตอบกับคำถาม (A–H)",
+          directions: "On the line before each answer, write the letter of the question that matches it correctly. Each question is used only once.",
+          headers: ["#", "Workbook Answer Clue", "Matched Question Letter & Text", "Self-Grade"],
+          items: [
+            { id: "L1-C1", num: "1", prompt: "from sexual reproduction", answer: "C — How is the sporophyte produced?", thai: "สปอโรไฟต์เกิดจากการสืบพันธุ์แบบอาศัยเพศ" },
+            { id: "L1-C2", num: "2", prompt: "plants that do not produce seeds", answer: "A — What are seedless plants?", thai: "พืชไร้เมล็ดคือพืชที่ไม่สร้างเมล็ด" },
+            { id: "L1-C3", num: "3", prompt: "mosses, liverworts, and ferns", answer: "B — What are some examples of seedless plants?", thai: "ตัวอย่างพืชไร้เมล็ด: มอสส์ ลิเวอร์เวิร์ต เฟิร์น" },
+            { id: "L1-C4", num: "4", prompt: "the process of transferring pollen to a female plant structure", answer: "E — What is pollination?", thai: "การถ่ายเรณูคือการส่งละอองเรณูไปยังโครงสร้างเพศเมีย" },
+            { id: "L1-C5", num: "5", prompt: "a gametophyte and a sporophyte stage", answer: "D — Between what two stages does the life cycle of a fern alternate?", thai: "วงจรชีวิตเฟิร์นสลับระหว่างแกมีโทไฟต์และสปอโรไฟต์" },
+            { id: "L1-C6", num: "6", prompt: "the diploid cell undergoes many cell divisions, forming an embryo", answer: "F — What happens after fertilization occurs?", thai: "หลังปฏิสนธิ เซลล์ดิพลอยด์แบ่งตัวเป็นเอ็มบริโอ" },
+            { id: "L1-C7", num: "7", prompt: "the embryo", answer: "H — What is the beginning of the sporophyte stage of seed plants?", thai: "เอ็มบริโอคือจุดเริ่มต้นของระยะสปอโรไฟต์ในพืชมีเมล็ด" },
+            { id: "L1-C8", num: "8", prompt: "the process of a seed beginning to grow", answer: "G — What is germination?", thai: "การงอกคือกระบวนการที่เมล็ดเริ่มเจริญเติบโต" }
+          ]
+        },
+        {
+          page: "Page 75",
+          title: "Mo4-L1: Lesson Review Quiz (Part 1 — True/False & Correction)",
+          thai: "แบบทดสอบท้ายบท ส่วนที่ 1 — ถูก (T) หรือ ผิด (F) พร้อมแก้ไขคำที่ขีดเส้นใต้",
+          directions: "Write <strong>T</strong> if the statement is true or <strong>F</strong> if false. If false, change the underlined word to make it true.",
+          headers: ["#", "Workbook Statement", "T / F & Correction", "Self-Grade"],
+          items: [
+            { id: "L1-Q1", num: "1", prompt: "<span class='ul-word'>Sexual</span> reproduction occurs when only one parent organism produces a new organism.", answer: "F → Asexual (Asexual reproduction occurs when only one parent produces a new organism.)", thai: "ผิด — แก้เป็น Asexual (ไม่อาศัยเพศ)" },
+            { id: "L1-Q2", num: "2", prompt: "Some seedless plants reproduce using <span class='ul-word'>spores</span>.", answer: "T (True)", thai: "ถูก — พืชไร้เมล็ดสืบพันธุ์ด้วยสปอร์" },
+            { id: "L1-Q3", num: "3", prompt: "Gymnosperms reproduce through the use of male and female <span class='ul-word'>flowers</span>.", answer: "F → cones (Gymnosperms reproduce through the use of cones.)", thai: "ผิด — พืชเมล็ดเปลือยใช้โคน (cones) ไม่ใช่ดอก" },
+            { id: "L1-Q4", num: "4", prompt: "The stamen is the <span class='ul-word'>male</span> reproductive organ of a flower.", answer: "T (True)", thai: "ถูก — เกสรเพศผู้เป็นอวัยวะสืบพันธุ์เพศผู้" }
+          ]
+        },
+        {
+          page: "Page 75",
+          title: "Mo4-L1: Lesson Review Quiz (Part 2 — Matching Set A & Set B)",
+          thai: "แบบทดสอบท้ายบท ส่วนที่ 2 — จับคู่ความหมายกับคำศัพท์ (ชุด A ข้อ 5–9 และ ชุด B ข้อ 10–14)",
+          directions: "On the line before each definition, write the letter of the term that matches it correctly. Each term is used only once.",
+          headers: ["#", "Set & Definition", "Correct Letter & Term", "Self-Grade"],
+          items: [
+            { id: "L1-Q5", num: "5", prompt: "<strong>[Set A]</strong> the diploid stage of a plant", answer: "E — sporophyte", thai: "ระยะดิพลอยด์ (2n) = สปอโรไฟต์" },
+            { id: "L1-Q6", num: "6", prompt: "<strong>[Set A]</strong> the haploid stage of a plant", answer: "C — gametophyte", thai: "ระยะแฮพลอยด์ (n) = แกมีโทไฟต์" },
+            { id: "L1-Q7", num: "7", prompt: "<strong>[Set A]</strong> period of no plant growth", answer: "A — dormancy", thai: "ระยะพักตัวของพืช" },
+            { id: "L1-Q8", num: "8", prompt: "<strong>[Set A]</strong> transfer of pollen to a female plant structure", answer: "D — pollination", thai: "การถ่ายเรณู" },
+            { id: "L1-Q9", num: "9", prompt: "<strong>[Set A]</strong> takes two growing seasons to produce flowers", answer: "B — biennial", thai: "พืชสองปี (ออกดอกในฤดูปลูกที่ 2)" },
+            { id: "L1-Q10", num: "10", prompt: "<strong>[Set B]</strong> the diploid stage of a plant", answer: "F — sporophyte", thai: "ระยะดิพลอยด์ (2n) = สปอโรไฟต์" },
+            { id: "L1-Q11", num: "11", prompt: "<strong>[Set B]</strong> the haploid stage of a plant", answer: "C — gametophyte", thai: "ระยะแฮพลอยด์ (n) = แกมีโทไฟต์" },
+            { id: "L1-Q12", num: "12", prompt: "<strong>[Set B]</strong> period of no plant growth", answer: "B — dormancy", thai: "ระยะพักตัวของพืช" },
+            { id: "L1-Q13", num: "13", prompt: "<strong>[Set B]</strong> transfer of pollen to a female plant structure", answer: "E — pollination", thai: "การถ่ายเรณู" },
+            { id: "L1-Q14", num: "14", prompt: "<strong>[Set B]</strong> takes two growing seasons to produce flowers", answer: "D — biennial", thai: "พืชสองปี" }
+          ]
+        }
+      ]
+    },
+    {
+      id: "L2",
+      code: "Mo4-L2",
+      title: "How Do Gymnosperms and Angiosperms Reproduce?",
+      thai: "พืชเมล็ดเปลือยและพืชดอกสืบพันธุ์อย่างไร?",
+      pages: "Pages 76–77",
+      shortTab: "L2: Gymno & Angio (76–77)",
+      sections: [
+        {
+          page: "Page 76",
+          title: "Mo4-L2: Vocabulary Review",
+          thai: "ทบทวนคำศัพท์ — วาดแผนภาพที่มีคำอธิบายและตอบคำถาม",
+          directions: "Make a labeled drawing to represent each term below (see visual cycle above). Then answer each question or respond to each statement.",
+          headers: ["#", "Vocabulary Term / Question", "Official Workbook Answer Key", "Self-Grade"],
+          items: [
+            { id: "L2-V1", num: "1", prompt: "<strong>alternation of generations</strong> (Labeled Drawing)", answer: "Cycle alternating between diploid Sporophyte (2n) → Meiosis → haploid Spores (n) → haploid Gametophyte (n) → Gametes → Pollination &amp; Fertilization → Zygote (2n). (See Diagram above.)", long: true, thai: "การสืบพันธุ์แบบสลับระหว่างระยะสปอโรไฟต์ (2n) กับระยะแกมีโทไฟต์ (n)" },
+            { id: "L2-V2", num: "2", prompt: "<strong>embryo</strong> (Labeled Drawing)", answer: "Diploid (2n) young plant formed when a zygote divides by mitosis inside the ovule/seed; germinates under favorable conditions into a new sporophyte plant. (See Diagram above.)", long: true, thai: "เอ็มบริโอ (ต้นอ่อน 2n) ที่เจริญจากไซโกตภายในเมล็ด" },
+            { id: "L2-V3", num: "3", prompt: "<strong>Define</strong> fruit and give one example of a fruit.", answer: "A plant structure that contains one or more seeds; develops from the ovary. Example: Apple.", long: true, thai: "ผล: โครงสร้างของพืชที่บรรจุเมล็ดตั้งแต่หนึ่งเมล็ดขึ้นไป เจริญมาจากรังไข่ ตัวอย่างเช่น แอปเปิล" },
+            { id: "L2-V4", num: "4", prompt: "What is mitosis?", answer: "A process of cell division that results in two genetically identical daughter cells.", long: true, thai: "ไมโทซิส: กระบวนการแบ่งเซลล์ที่ทำให้ได้เซลล์ลูก 2 เซลล์ที่มีพันธุกรรมเหมือนกันทุกประการ" }
+          ]
+        },
+        {
+          page: "Page 76",
+          title: "Mo4-L2: Key Concept Organizer",
+          thai: "ตารางจัดระบบแนวคิดหลัก — เติมคำในช่องว่างให้สมบูรณ์",
+          directions: "On each blank, write the term or phrase that correctly completes each sentence.",
+          headers: ["#", "Sentence with Blank", "Official Answer", "Self-Grade"],
+          items: [
+            { id: "L2-O1", num: "1", prompt: "The first plants to inhabit Earth most likely were __________.", answer: "seedless plants", thai: "พืชไร้เมล็ด" },
+            { id: "L2-O2", num: "2", prompt: "Two examples of seedless plants found on Earth today are __________ and __________.", answer: "mosses  &  ferns", thai: "มอสส์ และ เฟิร์น" },
+            { id: "L2-O3", num: "3", prompt: "The life cycle of a fern is an example of __________ generations.", answer: "alternation of", thai: "การสืบพันธุ์แบบสลับ (alternation of generations)" },
+            { id: "L2-O4", num: "4", prompt: "The diploid generation of ferns looks like green __________.", answer: "fronds / leafy structures", thai: "ใบเฟิร์น / โครงสร้างคล้ายใบสีเขียว" },
+            { id: "L2-O5", num: "5", prompt: "In ferns, haploid __________ are produced by the diploid generation.", answer: "spores", thai: "สปอร์" }
+          ]
+        },
+        {
+          page: "Page 77",
+          title: "Mo4-L2: Key Concept Check",
+          thai: "ตรวจสอบแนวคิดหลัก — ถูก (T) หรือ ผิด (F) พร้อมแก้ไขคำที่ขีดเส้นใต้",
+          directions: "Write <strong>T</strong> if true or <strong>F</strong> if false. If false, change the underlined word(s) to make it true.",
+          headers: ["#", "Workbook Statement", "T / F & Correction", "Self-Grade"],
+          items: [
+            { id: "L2-C1", num: "1", prompt: "Most land plants that cover Earth are <span class='ul-word'>seedless</span> plants.", answer: "F → seed", thai: "ผิด — พืชบกส่วนใหญ่บนโลกเป็นพืชมีเมล็ด (seed plants)" },
+            { id: "L2-C2", num: "2", prompt: "Seed plants include flowerless seed plants and <span class='ul-word'>haploid</span> seed plants.", answer: "F → flowering", thai: "ผิด — แก้เป็น flowering (พืชมีเมล็ดแบบมีดอก)" },
+            { id: "L2-C3", num: "3", prompt: "The haploid generation is within the <span class='ul-word'>diploid</span> tissue in a seed plant.", answer: "F → gametophyte", thai: "เฉลยในแบบฝึกหัดระบุ F → gametophyte", teacherNote: "Workbook Key Note: The official workbook key lists F → gametophyte; conceptually, in seed plants, the haploid gametophyte develops inside the diploid sporophyte tissue." },
+            { id: "L2-C4", num: "4", prompt: "<span class='ul-word'>Haploid</span> sperm and haploid eggs join during fertilization.", answer: "T (True)", thai: "ถูก — สเปิร์ม (n) และไข่ (n) รวมตัวกันในการปฏิสนธิ" },
+            { id: "L2-C5", num: "5", prompt: "Pollen grains form from tissue in the <span class='ul-word'>male reproductive structure</span> of seed plants.", answer: "T (True)", thai: "ถูก — ละอองเรณูสร้างจากโครงสร้างสืบพันธุ์เพศผู้" }
+          ]
+        },
+        {
+          page: "Page 77",
+          title: "Mo4-L2: Lesson Review Quiz",
+          thai: "แบบทดสอบท้ายบท — เลือกคำจากคลังคำศัพท์เติมลงในช่องว่าง",
+          directions: "On each line, write the term from the word bank that correctly completes each sentence. Each term is used only once.",
+          wordBank: ["cone", "ferns", "fertilization", "pistil", "pollination", "seed", "spores"],
+          headers: ["#", "Sentence", "Correct Term", "Self-Grade"],
+          items: [
+            { id: "L2-Q1", num: "1", prompt: "__________ develop into the haploid generation of seedless plants.", answer: "Spores", thai: "สปอร์" },
+            { id: "L2-Q2", num: "2", prompt: "A __________ consists of an embryo, a supply of food, and a protective covering.", answer: "seed", thai: "เมล็ด" },
+            { id: "L2-Q3", num: "3", prompt: "__________ occurs when pollen lands on a female reproductive structure of the same plant species.", answer: "Pollination", thai: "การถ่ายเรณู" },
+            { id: "L2-Q4", num: "4", prompt: "A __________ is the reproductive structure of the most common gymnosperms, conifers.", answer: "cone", thai: "โคน" },
+            { id: "L2-Q5", num: "5", prompt: "The female reproductive structure of a flower is the __________.", answer: "pistil", thai: "เกสรเพศเมีย" },
+            { id: "L2-Q6", num: "6", prompt: "__________ occurs when a sperm cell combines with an egg inside a flower's ovule.", answer: "Fertilization", thai: "การปฏิสนธิ" },
+            { id: "L2-Q7", num: "7", prompt: "Mosses and __________ are seedless plants that show an alternation of generations.", answer: "ferns", thai: "เฟิร์น" }
+          ]
+        }
+      ]
+    },
+    {
+      id: "L3",
+      code: "Mo4-L3",
+      title: "How Do Seedless and Seed Plants Reproduce?",
+      thai: "พืชไร้เมล็ดและพืชมีเมล็ดสืบพันธุ์อย่างไร?",
+      pages: "Pages 78–79",
+      shortTab: "L3: Seedless & Seed (78–79)",
+      sections: [
+        {
+          page: "Page 78",
+          title: "Mo4-L3: Vocabulary Review",
+          thai: "ทบทวนคำศัพท์ — อธิบายและเปรียบเทียบโครงสร้างสืบพันธุ์",
+          directions: "Answer each question or respond to each statement on the lines provided.",
+          headers: ["#", "Question / Prompt", "Official Workbook Answer Key", "Self-Grade"],
+          items: [
+            { id: "L3-V1", num: "1", prompt: "<strong>Explain</strong> the relationship between an ovule and ovary.", answer: "The ovule is the female reproductive structure where the haploid egg develops. The ovary is the structure located at the base of the style that contains one or more ovules. After fertilization, the ovary often develops into a fruit that contains the seeds.", long: true, thai: "ออวุลอยู่ภายในรังไข่และเป็นที่สร้างไข่ หลังปฏิสนธิ รังไข่จะเจริญเป็นผล ส่วนออวุลเจริญเป็นเมล็ด" },
+            { id: "L3-V2", num: "2", prompt: "What role do pollen grains play in the process of pollination?", answer: "Pollen grains form in male reproductive structures and contain sperm cells. During pollination, these grains land on a female reproductive structure of a plant of the same species.", long: true, thai: "ละอองเรณูบรรจุเซลล์สเปิร์มและถูกถ่ายทอดไปยังโครงสร้างเพศเมียของพืชชนิดเดียวกัน" },
+            { id: "L3-V3", num: "3", prompt: "<strong>Compare</strong> and <strong>contrast</strong> pistils and stamens.", answer: "<strong>Stamen:</strong> The male reproductive organ of a flower where pollen grains form.<br/><strong>Pistil:</strong> The female reproductive organ of a flower where pollen lands on the stigma and travels to the ovary.", long: true, thai: "เกสรเพศผู้ (Stamen) สร้างละอองเรณู · เกสรเพศเมีย (Pistil) รับละอองเรณูที่ยอดเกสรและส่งไปยังรังไข่" },
+            { id: "L3-V4", num: "4", prompt: "How is a seed different from a fruit?", answer: "A seed consists of a plant embryo, its food supply, and a protective covering. A fruit develops from the ovary (and sometimes other flower parts) and contains one or more seeds; its role is to protect and help disperse the seeds.", long: true, thai: "เมล็ดประกอบด้วยเอ็มบริโอ อาหารสะสม และเปลือกหุ้ม ส่วนผลเจริญจากรังไข่ ทำหน้าที่ห่อหุ้มและช่วยกระจายเมล็ด" },
+            { id: "L3-V5", num: "5", prompt: "What is a spore?", answer: "A spore is a haploid cell that develops into the gametophyte stage of a plant through mitosis and cell division. In seedless plants like mosses and ferns, spores are used for reproduction instead of seeds.", long: true, thai: "สปอร์คือเซลล์แฮพลอยด์ที่แบ่งตัวแบบไมโทซิสเจริญเป็นแกมีโทไฟต์ พืชไร้เมล็ดใช้สปอร์แทนเมล็ด" }
+          ]
+        },
+        {
+          page: "Page 78",
+          title: "Mo4-L3: Key Concept Organizer",
+          thai: "ตารางจัดระบบแนวคิดหลัก — เติมคำในช่องว่าง",
+          directions: "On each blank, write the term or phrase that correctly completes each sentence.",
+          headers: ["#", "Sentence with Blank", "Official Answer", "Self-Grade"],
+          items: [
+            { id: "L3-O1", num: "1", prompt: "Haploid plants produce __________ and __________.", answer: "eggs  &  sperms", thai: "ไข่ และ สเปิร์ม" },
+            { id: "L3-O2", num: "2", prompt: "Reproduction in ferns and mosses includes the alternation of __________.", answer: "generations", thai: "รุ่น / วงจรชีวิตแบบสลับ" },
+            { id: "L3-O3", num: "3", prompt: "Like ferns, mosses are another example of a(n) __________ plant.", answer: "seedless", thai: "พืชไร้เมล็ด" },
+            { id: "L3-O4", num: "4", prompt: "Moss found on rocks, bark, and soil are __________ plants.", answer: "non-vascular", thai: "พืชไม่มีท่อลำเลียง" },
+            { id: "L3-O5", num: "5", prompt: "Haploid plants grow by __________ and __________.", answer: "mitosis  &  cell division", thai: "ไมโทซิส และ การแบ่งเซลล์" }
+          ]
+        },
+        {
+          page: "Page 79",
+          title: "Mo4-L3: Key Concept Check",
+          thai: "ตรวจสอบแนวคิดหลัก — ถูก (T) หรือ ผิด (F) พร้อมแก้ไขคำที่ขีดเส้นใต้",
+          directions: "Write <strong>T</strong> if true or <strong>F</strong> if false. If false, change the underlined word(s) to make it true.",
+          headers: ["#", "Workbook Statement", "T / F & Correction", "Self-Grade"],
+          items: [
+            { id: "L3-C1", num: "1", prompt: "Pollen grains have <span class='ul-word'>soft</span>, protective coverings.", answer: "F → hard", thai: "ผิด — ละอองเรณูมีเปลือกหุ้มที่แข็ง (hard)" },
+            { id: "L3-C2", num: "2", prompt: "Eggs are produced from <span class='ul-word'>pollen cells</span>.", answer: "F → ovules", thai: "ผิด — ไข่ถูกสร้างจากออวุล (ovules)" },
+            { id: "L3-C3", num: "3", prompt: "<span class='ul-word'>Pollen cells</span> are transported by wind, animals, gravity, and water currents.", answer: "T (True)", thai: "ถูก — ลม สัตว์ แรงโน้มถ่วง และน้ำช่วยพาละอองเรณู" },
+            { id: "L3-C4", num: "4", prompt: "<span class='ul-word'>Only a few</span> pollen grains are produced by male reproductive structures.", answer: "F → Many", thai: "ผิด — สร้างละอองเรณูจำนวนมาก (Many)" },
+            { id: "L3-C5", num: "5", prompt: "Pollination occurs when pollen grains land on a <span class='ul-word'>female</span> reproductive structure of the same species.", answer: "T (True)", thai: "ถูก — ตกลงบนโครงสร้างสืบพันธุ์เพศเมียของพืชชนิดเดียวกัน" }
+          ]
+        },
+        {
+          page: "Page 79",
+          title: "Mo4-L3: Lesson Review Quiz",
+          thai: "แบบทดสอบท้ายบท — ข้อสอบปรนัย (เลือกตัวอักษรคำตอบที่ถูกต้อง)",
+          directions: "On the line before each question or statement, write the letter of the correct answer.",
+          headers: ["#", "Multiple-Choice Question", "Correct Answer", "Self-Grade"],
+          items: [
+            { id: "L3-Q1", num: "1", prompt: "Which type of plant produces a seed without a flower?<ul class='mc-opts'><li>A. fern</li><li>B. moss</li><li>C. conifer</li></ul>", answer: "C — conifer", thai: "พืชจำพวกสน (conifer) เป็นพืชเมล็ดเปลือย ไม่มีดอก" },
+            { id: "L3-Q2", num: "2", prompt: "The alternation of generations occurs when the life cycle of an organism alternates between<ul class='mc-opts'><li>A. haploid and diploid generations.</li><li>B. seedless and seed-producing generations.</li><li>C. flowering and non-flowering generations.</li></ul>", answer: "A — haploid and diploid generations.", thai: "สลับระหว่างรุ่นแฮพลอยด์ (n) กับรุ่นดิพลอยด์ (2n)" },
+            { id: "L3-Q3", num: "3", prompt: "Which of the following is always true about a fruit?<ul class='mc-opts'><li>A. It is edible.</li><li>B. It contains a seed.</li><li>C. It is colorful and juicy</li></ul>", answer: "B — It contains a seed.", thai: "ผลทางพฤกษศาสตร์จะมีเมล็ดอยู่ภายในเสมอ" },
+            { id: "L3-Q4", num: "4", prompt: "Which statement describes a characteristic of gymnosperms?<ul class='mc-opts'><li>A. They produce spores.</li><li>B. They produce colorful flowers.</li><li>C. They produce horizontal stems called stolons.</li><li>D. They produce seeds that are not surrounded by fruit.</li></ul>", answer: "D — They produce seeds that are not surrounded by fruit.", thai: "พืชเมล็ดเปลือยสร้างเมล็ดที่ไม่มีผลห่อหุ้ม" }
+          ]
+        }
+      ]
+    },
+    {
+      id: "L4",
+      code: "Mo4-L4",
+      title: "What is Plant Propagation and Different Types of Plant Propagation?",
+      thai: "การขยายพันธุ์พืชคืออะไร และมีวิธีใดบ้าง?",
+      pages: "Pages 80–81",
+      shortTab: "L4: Propagation (80–81)",
+      sections: [
+        {
+          page: "Page 80",
+          title: "Mo4-L4: Vocabulary Review",
+          thai: "ทบทวนคำศัพท์ — เติมคำในช่องว่าง",
+          directions: "Fill in the Blanks.",
+          headers: ["#", "Sentence with Blank", "Official Answer", "Self-Grade"],
+          items: [
+            { id: "L4-V1", num: "1", prompt: "__________ propagation uses seeds to grow new plants.", answer: "Sexual", thai: "การขยายพันธุ์แบบอาศัยเพศ (ใช้เมล็ด)" },
+            { id: "L4-V2", num: "2", prompt: "In __________ propagation, the new plant is a copy of the parent.", answer: "asexual", thai: "การขยายพันธุ์แบบไม่อาศัยเพศ (ได้ต้นใหม่เหมือนต้นแม่)" },
+            { id: "L4-V3", num: "3", prompt: "The method where a plant part is cut and planted is called __________.", answer: "cutting", thai: "การปักชำ" },
+            { id: "L4-V4", num: "4", prompt: "__________ is a method where you use jelly with nutrients to grow plants.", answer: "Plant tissue culture", thai: "การเพาะเลี้ยงเนื้อเยื่อพืช" },
+            { id: "L4-V5", num: "5", prompt: "To avoid disease, tools and hands must be kept __________.", answer: "clean", thai: "สะอาด (ป้องกันเชื้อโรคและเชื้อรา)" }
+          ]
+        },
+        {
+          page: "Page 80",
+          title: "Mo4-L4: Key Concept Organizer",
+          thai: "ตารางจัดระบบแนวคิดหลัก — จับคู่วิธีขยายพันธุ์ (Column A) กับคำอธิบาย (Column B)",
+          directions: "Match the method in Column A to the correct description in Column B.",
+          headers: ["#", "Column A (Method)", "Matched Letter & Column B Description", "Self-Grade"],
+          items: [
+            { id: "L4-O1", num: "1", prompt: "Cutting (การปักชำ)", answer: "D — Cut a part of the plant and grow it", thai: "ตัดส่วนของพืชมาปลูก" },
+            { id: "L4-O2", num: "2", prompt: "Layering (การตอนกิ่ง/โน้มกิ่ง)", answer: "B — Grow roots from a branch while it's still attached", thai: "ทำให้ออกรากขณะที่กิ่งยังติดอยู่กับต้นแม่" },
+            { id: "L4-O3", num: "3", prompt: "Grafting (การต่อกิ่ง)", answer: "C — Join parts of two plants to grow as one", thai: "นำส่วนของพืชสองต้นมาเชื่อมต่อให้เติบโตเป็นต้นเดียว" },
+            { id: "L4-O4", num: "4", prompt: "Division (การแยกกอ)", answer: "A — Split a big plant into smaller plants", thai: "แยกต้นใหญ่หรือกอพืชออกเป็นต้นย่อย" },
+            { id: "L4-O5", num: "5", prompt: "Tissue Culture (การเพาะเลี้ยงเนื้อเยื่อ)", answer: "E — Grow plant parts in jelly with nutrients", thai: "เลี้ยงชิ้นส่วนพืชในอาหารวุ้นที่มีธาตุอาหาร" }
+          ]
+        },
+        {
+          page: "Page 81",
+          title: "Mo4-L4: Key Concept Check",
+          thai: "ตรวจสอบแนวคิดหลัก — ตอบคำถามเชิงอธิบายสั้นๆ",
+          directions: "Short answer explain.",
+          headers: ["#", "Scenario Question", "Official Workbook Answer Key", "Self-Grade"],
+          items: [
+            { id: "L4-C1", num: "1", prompt: "You are working in a school garden. You want to grow more jasmine plants using branches. Which method would you use and what steps would you follow?", answer: "It is recommended to use <strong>layering</strong>. The steps are to bend a branch down to the ground, cover a part of it with soil while it is still attached to the parent plant, wait for it to grow roots, and then cut it away to grow as a new plant.", long: true, thai: "แนะนำให้ใช้การตอนกิ่ง/โน้มกิ่ง (Layering): โน้มกิ่งลงดิน กลบดินขณะยังติดต้นแม่ รอจนออกราก แล้วตัดแยกไปปลูก" },
+            { id: "L4-C2", num: "2", prompt: "A scientist is growing orchids in a lab. What method is being used and why is this useful for rare plants?", answer: "The method used to grow orchids in a lab is <strong>plant tissue culture</strong>. This is useful for rare plants because it allows for growing many disease-free plants in controlled lab conditions from just a small piece of tissue.", long: true, thai: "ใช้การเพาะเลี้ยงเนื้อเยื่อ (Plant tissue culture) เพราะสร้างต้นพืชหายากที่ปลอดโรคได้จำนวนมากจากเนื้อเยื่อเพียงชิ้นเล็กๆ" }
+          ]
+        },
+        {
+          page: "Page 81",
+          title: "Mo4-L4: Lesson Review Quiz",
+          thai: "แบบทดสอบท้ายบท — ข้อสอบปรนัย",
+          directions: "On the line before each question or statement, write the letter of the correct answer.",
+          headers: ["#", "Multiple-Choice Question", "Correct Answer", "Self-Grade"],
+          items: [
+            { id: "L4-Q1", num: "1", prompt: "What is the main goal of plant propagation?<ul class='mc-opts'><li>A. To change plant colors</li><li>B. To decorate gardens</li><li>C. To make new plants from existing ones</li><li>D. To stop plant growth</li></ul>", answer: "C — To make new plants from existing ones", thai: "เพื่อสร้างต้นพืชใหม่จากต้นเดิมที่มีอยู่" },
+            { id: "L4-Q2", num: "2", prompt: "Which method uses seeds to grow new plants?<ul class='mc-opts'><li>A. Layering</li><li>B. Grafting</li><li>C. Sexual propagation</li><li>D. Cutting</li></ul>", answer: "C — Sexual propagation", thai: "การขยายพันธุ์แบบอาศัยเพศใช้เมล็ด" },
+            { id: "L4-Q3", num: "3", prompt: "What is true about asexual propagation?<ul class='mc-opts'><li>A. It produces different plants</li><li>B. It always uses seeds</li><li>C. It needs pollination</li><li>D. It produces clones</li></ul>", answer: "D — It produces clones", thai: "ได้ต้นพืชใหม่ที่เหมือนต้นแม่ทุกประการ (clones)" },
+            { id: "L4-Q4", num: "4", prompt: "Which method involves placing a part of the plant in jelly with nutrients?<ul class='mc-opts'><li>A. Division</li><li>B. Grafting</li><li>C. Cutting</li><li>D. Plant tissue culture</li></ul>", answer: "D — Plant tissue culture", thai: "การเพาะเลี้ยงเนื้อเยื่อพืช" },
+            { id: "L4-Q5", num: "5", prompt: "Why is grafting useful?<ul class='mc-opts'><li>A. It creates flowers only</li><li>B. It helps mix good traits</li><li>C. It grows plants from seeds</li><li>D. It works only in winter</li></ul>", answer: "B — It helps mix good traits", thai: "ช่วยรวมลักษณะเด่นของพืชสองต้นเข้าด้วยกัน" }
+          ]
+        }
+      ]
+    },
+    {
+      id: "L5",
+      code: "Mo4-L5",
+      title: "Photosynthesis: How Do Plants Get Energy?",
+      thai: "การสังเคราะห์ด้วยแสง: พืชได้รับพลังงานได้อย่างไร?",
+      pages: "Pages 82–83",
+      shortTab: "L5: Photosynthesis (82–83)",
+      sections: [
+        {
+          page: "Page 82",
+          title: "Mo4-L5: Vocabulary Review",
+          thai: "ทบทวนคำศัพท์ — เติมตารางการสังเคราะห์ด้วยแสงและอธิบายความสัมพันธ์",
+          directions: "Complete this chart by writing your answers in the correct spaces. Then answer Question 4 using the terms listed below.",
+          wordBank: ["cellular respiration", "energy", "photosynthesis"],
+          headers: ["#", "Photosynthesis Chart / Question", "Official Workbook Answer Key", "Self-Grade"],
+          items: [
+            { id: "L5-V1", num: "1", prompt: "In which organelle does this process (Photosynthesis) occur?", answer: "Chloroplasts", thai: "คลอโรพลาสต์" },
+            { id: "L5-V2", num: "2", prompt: "What are the reactants of this process?", answer: "Light energy, water and carbon dioxide", thai: "พลังงานแสง น้ำ และแก๊สคาร์บอนไดออกไซด์" },
+            { id: "L5-V3", num: "3", prompt: "What are the products of this process?", answer: "Glucose (sugar) and oxygen", thai: "กลูโคส (น้ำตาล) และแก๊สออกซิเจน" },
+            { id: "L5-V4", num: "4", prompt: "Plants conduct both photosynthesis and cellular respiration. How are these two processes related?", answer: "Plants conduct photosynthesis to make food <strong>energy</strong> (glucose), and then use <strong>cellular respiration</strong> to break that food down into a usable form of energy (ATP). The products of <strong>photosynthesis</strong> are the reactants for <strong>cellular respiration</strong>.", long: true, thai: "พืชสังเคราะห์ด้วยแสงเพื่อสร้างอาหาร (กลูโคส) แล้วใช้การหายใจระดับเซลล์สลายอาหารให้เป็นพลังงาน ATP ผลิตภัณฑ์ของการสังเคราะห์ด้วยแสงคือสารตั้งต้นของการหายใจระดับเซลล์" }
+          ]
+        },
+        {
+          page: "Page 82",
+          title: "Mo4-L5: Key Concept Organizer",
+          thai: "ตารางจัดระบบแนวคิดหลัก — เนื้อเยื่อลำเลียงและ 3 หน้าที่สำคัญเพื่อการอยู่รอดของพืช",
+          directions: "Answer each question or respond to each statement on the lines provided.",
+          headers: ["#", "Question / Prompt", "Official Workbook Answer Key", "Self-Grade"],
+          items: [
+            { id: "L5-O1", num: "1", prompt: "Name two types of vascular tissue found in most plants.", answer: "Xylem and Phloem", thai: "ไซเล็ม (Xylem) และ โฟลเอ็ม (Phloem)" },
+            { id: "L5-O2", num: "2", prompt: "Through which type of vascular tissue is water transported from the roots to the stem?", answer: "Xylem", thai: "ไซเล็ม (ท่อลำเลียงน้ำ)" },
+            { id: "L5-O3", num: "3", prompt: "Which vascular tissue only allows for the one-way flow of materials?", answer: "Xylem flows upward from roots to the rest of the plant.", thai: "ไซเล็มลำเลียงทิศทางเดียวจากรากขึ้นสู่ส่วนต่างๆ ของพืช" },
+            { id: "L5-O4", num: "4", prompt: "Name three functions needed for a plant to survive:<br/>• <strong>Move</strong> &nbsp;|&nbsp; • <strong>Make</strong> &nbsp;|&nbsp; • <strong>Break</strong>", answer: "• <strong>Move:</strong> Transport of water and nutrients through vascular tissue.<br/>• <strong>Make:</strong> Produce food through photosynthesis.<br/>• <strong>Break:</strong> Break down food through cellular respiration to get energy.", long: true, thai: "ลำเลียง (Move) · สร้างอาหาร (Make) · สลายอาหารให้ได้พลังงาน (Break)" }
+          ]
+        },
+        {
+          page: "Page 83",
+          title: "Mo4-L5: Key Concept Check",
+          thai: "ตรวจสอบแนวคิดหลัก — ถูก (T) หรือ ผิด (F) พร้อมแก้ไขคำที่ขีดเส้นใต้",
+          directions: "Write <strong>T</strong> if true or <strong>F</strong> if false. If false, change the underlined term to make it true.",
+          headers: ["#", "Workbook Statement", "T / F & Correction", "Self-Grade"],
+          items: [
+            { id: "L5-C1", num: "1", prompt: "<span class='ul-word'>Energy</span> is required by all organisms for life.", answer: "T (True)", thai: "ถูก — สิ่งมีชีวิตทุกชนิดต้องการพลังงานในการดำรงชีวิต" },
+            { id: "L5-C2", num: "2", prompt: "Cellular respiration converts <span class='ul-word'>energy from the Sun into food molecules.</span>", answer: "F → food molecules into usable energy (ATP)", thai: "ผิด — เปลี่ยนโมเลกุลอาหารให้เป็นพลังงานที่นำไปใช้ได้ (ATP)" },
+            { id: "L5-C3", num: "3", prompt: "<span class='ul-word'>Glucose</span> molecules are broken down into carbon and oxygen.", answer: "F → Sugar", thai: "เฉลยในแบบฝึกหัดระบุ F → Sugar", teacherNote: "Workbook Key Note: The official workbook key writes F → Sugar; scientifically, glucose/sugar is broken down into carbon dioxide (CO₂) and water (H₂O) during cellular respiration." },
+            { id: "L5-C4", num: "4", prompt: "The process of <span class='ul-word'>cellular respiration</span> is necessary for a plant to grow and reproduce.", answer: "T (True)", thai: "ถูก — พืชต้องใช้พลังงานจากการหายใจระดับเซลล์เพื่อเติบโตและสืบพันธุ์" },
+            { id: "L5-C5", num: "5", prompt: "Cellular respiration takes place in <span class='ul-word'>chloroplasts</span>.", answer: "F → cytoplasm and mitochondria", thai: "ผิด — เกิดขึ้นในไซโทพลาซึมและไมโทคอนเดรีย" },
+            { id: "L5-C6", num: "6", prompt: "Cellular respiration requires <span class='ul-word'>water</span> and produces carbon dioxide as a waste product.", answer: "F → glucose and oxygen", thai: "ผิด — ต้องใช้กลูโคสและออกซิเจน" }
+          ]
+        },
+        {
+          page: "Page 83",
+          title: "Mo4-L5: Lesson Review Quiz",
+          thai: "แบบทดสอบท้ายบท — ข้อสอบปรนัย",
+          directions: "On the line before each question or statement, write the letter of the correct answer.",
+          headers: ["#", "Multiple-Choice Question", "Correct Answer", "Self-Grade"],
+          items: [
+            { id: "L5-Q1", num: "1", prompt: "In which part of a plant does photosynthesis take place?<ul class='mc-opts'><li>A. the roots</li><li>B. the leaves</li><li>C. the flowers</li></ul>", answer: "B — the leaves", thai: "ใบ (leaves)" },
+            { id: "L5-Q2", num: "2", prompt: "Plants use chlorophyll during photosynthesis to absorb<ul class='mc-opts'><li>A. light.</li><li>B. sugar.</li><li>C. water.</li></ul>", answer: "A — light.", thai: "คลอโรฟิลล์ดูดกลืนแสง" },
+            { id: "L5-Q3", num: "3", prompt: "What is the purpose of cellular respiration?<ul class='mc-opts'><li>A. to store sugar</li><li>B. to release energy</li><li>C. to make chlorophyll</li></ul>", answer: "B — to release energy", thai: "เพื่อปลดปล่อยพลังงาน (ATP)" },
+            { id: "L5-Q4", num: "4", prompt: "In which part of a plant leaf does most photosynthesis occur?<ul class='mc-opts'><li>A. the cuticle</li><li>B. the stomata</li><li>C. the chloroplasts</li><li>D. the vascular tissue</li></ul>", answer: "C — the chloroplasts", thai: "คลอโรพลาสต์ (chloroplasts)" },
+            { id: "L5-Q5", num: "5", prompt: "During photosynthesis, chlorophyll absorbs<ul class='mc-opts'><li>A. water.</li><li>B. glucose.</li><li>C. light energy.</li><li>D. carbon dioxide.</li></ul>", answer: "C — light energy.", thai: "พลังงานแสง (light energy)" }
+          ]
+        }
+      ]
+    },
+    {
+      id: "L6",
+      code: "Mo4-L6",
+      title: "How Are Photosynthesis and Cellular Respiration Related?",
+      thai: "การสังเคราะห์ด้วยแสงและการหายใจระดับเซลล์สัมพันธ์กันอย่างไร?",
+      pages: "Pages 84–85",
+      shortTab: "L6: Respiration (84–85)",
+      sections: [
+        {
+          page: "Page 84",
+          title: "Mo4-L6: Vocabulary Review",
+          thai: "ทบทวนคำศัพท์ — ตารางการหายใจระดับเซลล์และแหล่งพลังงาน",
+          directions: "Complete this chart by writing your answers in the correct spaces. Then answer Question 4 using the terms listed below.",
+          wordBank: ["cellular respiration", "energy", "photosynthesis"],
+          headers: ["#", "Cellular Respiration Chart / Question", "Official Workbook Answer Key", "Self-Grade"],
+          items: [
+            { id: "L6-V1", num: "1", prompt: "In which organelle does this process (Cellular Respiration) occur?", answer: "Cytoplasm and Mitochondria", thai: "ไซโทพลาซึม และ ไมโทคอนเดรีย" },
+            { id: "L6-V2", num: "2", prompt: "What are the reactants of this process?", answer: "Glucose (sugar) and oxygen", thai: "กลูโคส (น้ำตาล) และแก๊สออกซิเจน" },
+            { id: "L6-V3", num: "3", prompt: "What are the products of this process?", answer: "Carbon dioxide, water, and ATP (energy)", thai: "คาร์บอนไดออกไซด์ น้ำ และพลังงาน ATP" },
+            { id: "L6-V4", num: "4", prompt: "What is the energy source that drives photosynthesis?", answer: "The <strong>energy</strong> source that drives <strong>photosynthesis</strong> for <strong>cellular respiration</strong> is light energy (from the Sun).", long: true, thai: "แหล่งพลังงานที่ขับเคลื่อนการสังเคราะห์ด้วยแสงคือพลังงานแสงจากดวงอาทิตย์" }
+          ]
+        },
+        {
+          page: "Page 84",
+          title: "Mo4-L6: Key Concept Organizer",
+          thai: "ตารางจัดระบบแนวคิดหลัก — การลำเลียงอาหารและการแลกเปลี่ยนแก๊ส (ข้อ 5–8)",
+          directions: "Answer each question or respond to each statement on the lines provided.",
+          headers: ["#", "Question", "Official Workbook Answer Key", "Self-Grade"],
+          items: [
+            { id: "L6-O5", num: "5", prompt: "Through which type of vascular tissue is sugar produced in the leaves transported to other plant cells?", answer: "Phloem", thai: "โฟลเอ็ม (ท่อลำเลียงอาหาร)" },
+            { id: "L6-O6", num: "6", prompt: "How does water vapor escape from the plant?", answer: "The water vapor escapes from the plant through tiny openings in the leaves called <strong>stomata</strong>.", long: true, thai: "ไอน้ำระเหยออกทางรูเปิดขนาดเล็กบนใบที่เรียกว่า ปากใบ (stomata)" },
+            { id: "L6-O7", num: "7", prompt: "Through which vascular tissue is energy brought to cells throughout the plant?", answer: "Phloem", thai: "โฟลเอ็ม (ลำเลียงน้ำตาลซึ่งเป็นแหล่งพลังงาน)" },
+            { id: "L6-O8", num: "8", prompt: "Through what structure do carbon dioxide and oxygen pass in and out of the plant?", answer: "Stomata", thai: "ปากใบ (Stomata)" }
+          ]
+        },
+        {
+          page: "Page 85",
+          title: "Mo4-L6: Key Concept Check",
+          thai: "ตรวจสอบแนวคิดหลัก — ถูก (T) หรือ ผิด (F) พร้อมแก้ไขคำที่ขีดเส้นใต้",
+          directions: "Write <strong>T</strong> if true or <strong>F</strong> if false. If false, change the underlined term to make it true.",
+          headers: ["#", "Workbook Statement", "T / F & Correction", "Self-Grade"],
+          items: [
+            { id: "L6-C1", num: "1", prompt: "Cells must be able to break down <span class='ul-word'>glucose</span> because the energy stored in it is too powerful for cells to use it all at once.", answer: "T (True)", thai: "ถูก — เซลล์ต้องค่อยๆ สลายกลูโคสเป็นพลังงานย่อยๆ (ATP)" },
+            { id: "L6-C2", num: "2", prompt: "The chemical bonds in <span class='ul-word'>food molecules</span> provide energy for life.", answer: "T (True)", thai: "ถูก — พันธะเคมีในโมเลกุลอาหารเก็บพลังงานไว้" },
+            { id: "L6-C3", num: "3", prompt: "The ability of a plant to repair tissue depends on <span class='ul-word'>cellular respiration</span>.", answer: "T (True)", thai: "ถูก — การซ่อมแซมเนื้อเยื่อต้องอาศัยพลังงานจากการหายใจระดับเซลล์" },
+            { id: "L6-C4", num: "4", prompt: "Cellular respiration involves a series of <span class='ul-word'>chemical reactions</span>.", answer: "T (True)", thai: "ถูก — ประกอบด้วยปฏิกิริยาเคมีหลายขั้นตอนต่อเนื่องกัน" },
+            { id: "L6-C5", num: "5", prompt: "ATP molecules result from the breakdown of <span class='ul-word'>water and oxygen</span>.", answer: "F → glucose (sugar)", thai: "ผิด — ATP เกิดจากการสลายกลูโคส (น้ำตาล)" },
+            { id: "L6-C6", num: "6", prompt: "Cellular respiration <span class='ul-word'>can occur</span> without photosynthesis.", answer: "F → depends on", thai: "ผิด — การหายใจระดับเซลล์พึ่งพา (depends on) ผลิตภัณฑ์จากการสังเคราะห์ด้วยแสง" }
+          ]
+        },
+        {
+          page: "Page 85",
+          title: "Mo4-L6: Lesson Review Quiz",
+          thai: "แบบทดสอบท้ายบท — เลือกคำจากคลังคำศัพท์เติมลงในช่องว่าง",
+          directions: "On each line, write the term from the word bank that correctly completes each sentence. Each term is used only once.",
+          wordBank: ["glucose", "mitochondria", "oxygen", "phloem", "stomata", "xylem"],
+          headers: ["#", "Sentence", "Correct Term", "Self-Grade"],
+          items: [
+            { id: "L6-Q1", num: "1", prompt: "Water travels from the roots of a plant to its stems and leaves through __________ cells.", answer: "xylem", thai: "ไซเล็ม" },
+            { id: "L6-Q2", num: "2", prompt: "Sugar travels from the leaves to the rest of the plant through __________ cells.", answer: "phloem", thai: "โฟลเอ็ม" },
+            { id: "L6-Q3", num: "3", prompt: "Gases move through openings in leaves called __________.", answer: "stomata", thai: "ปากใบ" },
+            { id: "L6-Q4", num: "4", prompt: "Plants make energy-storing __________ during photosynthesis.", answer: "glucose", thai: "กลูโคส" },
+            { id: "L6-Q5", num: "5", prompt: "Respiration occurs in the cytoplasm and __________ of cells.", answer: "mitochondria", thai: "ไมโทคอนเดรีย" },
+            { id: "L6-Q6", num: "6", prompt: "Respiration requires __________, which is a waste given off during photosynthesis.", answer: "oxygen", thai: "ออกซิเจน" }
+          ]
+        }
+      ]
+    },
+    {
+      id: "L7",
+      code: "Mo4-L7",
+      title: "Importance of Nutrients in Plants",
+      thai: "ความสำคัญของธาตุอาหารในพืช (ธาตุอาหารหลัก ธาตุอาหารรอง และอาการขาดธาตุ)",
+      pages: "Pages 86–87",
+      shortTab: "L7: Plant Nutrients (86–87)",
+      sections: [
+        {
+          page: "Page 86",
+          title: "Mo4-L7: Vocabulary Review",
+          thai: "ทบทวนคำศัพท์ — จับคู่คำศัพท์กับความหมาย",
+          directions: "Match the definition.",
+          headers: ["#", "Vocabulary Term", "Matched Letter & Definition", "Self-Grade"],
+          items: [
+            { id: "L7-V1", num: "1", prompt: "Macronutrient (ธาตุอาหารหลัก)", answer: "d — Substance needed by plants in large amounts", thai: "ธาตุที่พืชต้องการในปริมาณมาก" },
+            { id: "L7-V2", num: "2", prompt: "Micronutrient (ธาตุอาหารรอง/เสริม)", answer: "a — Substance needed by plants in small amounts", thai: "ธาตุที่พืชต้องการในปริมาณน้อย" },
+            { id: "L7-V3", num: "3", prompt: "Chlorophyll (คลอโรฟิลล์)", answer: "b — Green pigment that helps in photosynthesis", thai: "สารสีเขียวที่ช่วยในการสังเคราะห์ด้วยแสง" },
+            { id: "L7-V4", num: "4", prompt: "Nutrient (ธาตุอาหาร)", answer: "c — Substance needed by plants to grow and stay healthy", thai: "สารที่พืชต้องการเพื่อการเจริญเติบโตและแข็งแรง" }
+          ]
+        },
+        {
+          page: "Page 86",
+          title: "Mo4-L7: Key Concept Organizer (3-Way Venn Diagram: N · P · K)",
+          thai: "แผนภาพเวนน์ 3 วง เปรียบเทียบไนโตรเจน (N) ฟอสฟอรัส (P) และโพแทสเซียม (K)",
+          directions: "In groups, compare Nitrogen, Phosphorus, and Potassium using a 3-way Venn Diagram (also illustrated in the diagram above).",
+          headers: ["#", "Venn Diagram Region", "Official Workbook Answer Key", "Self-Grade"],
+          items: [
+            { id: "L7-O1", num: "Venn", prompt: "<strong>3-Way Venn Summary (N, P, K &amp; Center Overlap)</strong>", answer: "• <strong>Nitrogen (N):</strong> Part of chlorophyll; helps make food from sunlight; present in proteins and DNA.<br/>• <strong>Phosphorus (P):</strong> Part of genetic material; controls flowering, fruit setting, and seed formation.<br/>• <strong>Potassium (K):</strong> Helps in water absorption and transport; controls opening/closing of stomata.<br/>• <strong>Center (Shared by all 3):</strong> Essential macronutrients needed in large amounts for healthy plant growth and development.", long: true, thai: "N สร้างคลอโรฟิลล์/โปรตีน/DNA · P ออกดอกติดผลสร้างเมล็ด · K ดูดซึมน้ำและควบคุมปากใบ · ตรงกลาง: ธาตุอาหารหลักที่จำเป็นในปริมาณมาก" }
+          ]
+        },
+        {
+          page: "Page 87",
+          title: "Mo4-L7: Key Concept Check",
+          thai: "ตรวจสอบแนวคิดหลัก — วิเคราะห์อาการขาดธาตุอาหารและการเลือกใช้ปุ๋ย",
+          directions: "Answer each question.",
+          headers: ["#", "Diagnostic Question", "Official Workbook Answer Key", "Self-Grade"],
+          items: [
+            { id: "L7-C1", num: "1", prompt: "A plant has pale green leaves starting from the bottom. Which nutrient might be missing? Why?", answer: "<strong>Nitrogen:</strong> Deficiency causes yellowing (pale green) starting from the older, lower leaves.", long: true, thai: "ขาดไนโตรเจน (N) — ทำให้ใบแก่ด้านล่างมีสีเขียวซีดหรือเหลืองก่อน" },
+            { id: "L7-C2", num: "2", prompt: "A farmer wants more fruits on a chili plant. Which nutrient should they increase?", answer: "<strong>Phosphorus:</strong> It is responsible for controlling flowering and fruit setting.", long: true, thai: "เพิ่มฟอสฟอรัส (P) — เพราะควบคุมการออกดอกและการติดผล" }
+          ]
+        },
+        {
+          page: "Page 87",
+          title: "Mo4-L7: Lesson Review Quiz (Part 1 — True/False & Correction)",
+          thai: "แบบทดสอบท้ายบท ส่วนที่ 1 — ถูก (T) หรือ ผิด (F) พร้อมเขียนข้อความที่ถูกต้อง",
+          directions: "Mark <strong>T</strong> for true or <strong>F</strong> for false. If false, write the correct answer.",
+          headers: ["#", "Workbook Statement", "T / F & Correction", "Self-Grade"],
+          items: [
+            { id: "L7-Q1", num: "1", prompt: "Nitrogen helps in the formation of flowers and seeds.", answer: "F — Phosphorus helps in the formation of flowers and seeds.", thai: "ผิด — ฟอสฟอรัส (Phosphorus) ช่วยในการสร้างดอกและเมล็ด" },
+            { id: "L7-Q2", num: "2", prompt: "Magnesium is part of the chlorophyll molecule.", answer: "T (True)", thai: "ถูก — แมกนีเซียมเป็นองค์ประกอบของโมเลกุลคลอโรฟิลล์" },
+            { id: "L7-Q3", num: "3", prompt: "Potassium helps in the absorption of nitrogen.", answer: "F — Calcium helps the plant absorb nitrogen for maximum benefit.", thai: "ผิด — แคลเซียม (Calcium) ช่วยให้พืชดูดซึมไนโตรเจนได้ดี" },
+            { id: "L7-Q4", num: "4", prompt: "Sulphur is needed to give unique smells to the plant.", answer: "T (True)", thai: "ถูก — กำมะถัน (Sulphur) ทำให้พืชมีกลิ่นเฉพาะตัว" }
+          ]
+        },
+        {
+          page: "Page 87",
+          title: "Mo4-L7: Lesson Review Quiz (Part 2 — Fill in the Blanks)",
+          thai: "แบบทดสอบท้ายบท ส่วนที่ 2 — เติมคำในช่องว่าง",
+          directions: "Fill in the Blanks.",
+          headers: ["#", "Sentence with Blank", "Official Answer", "Self-Grade"],
+          items: [
+            { id: "L7-F1", num: "1", prompt: "__________ helps in water absorption and movement.", answer: "Potassium", thai: "โพแทสเซียม (K)" },
+            { id: "L7-F2", num: "2", prompt: "A symptom of nitrogen deficiency is __________ leaves.", answer: "yellow (pale green)", thai: "ใบสีเหลือง (เขียวซีด)" },
+            { id: "L7-F3", num: "3", prompt: "Calcium helps in __________ formation and germination.", answer: "seed", thai: "การสร้างเมล็ดและการงอกของเมล็ด" },
+            { id: "L7-F4", num: "4", prompt: "Magnesium deficiency causes __________ yellowing with green veins.", answer: "interveinal", thai: "ใบเหลืองระหว่างเส้นใบ (โดยเส้นใบยังคงสีเขียว)" }
+          ]
+        }
+      ]
+    }
+  ];
+
+  /* ==================== EN-TH BILINGUAL GLOSSARY ==================== */
+  const GLOSSARY = [
+    { en: "Trait", th: "ลักษณะเฉพาะของสิ่งมีชีวิต", cat: "Reproduction", def: "A distinguishing characteristic of an organism (L1)." },
+    { en: "Stamen", th: "เกสรเพศผู้", cat: "Reproduction", def: "Male reproductive organ of a flower where pollen grains form (L1, L3)." },
+    { en: "Pistil", th: "เกสรเพศเมีย", cat: "Reproduction", def: "Female reproductive organ of a flower consisting of stigma, style, and ovary (L1–L3)." },
+    { en: "Pollination", th: "การถ่ายเรณู", cat: "Reproduction", def: "Transfer of pollen grains onto a female plant structure of the same species (L1–L3)." },
+    { en: "Fertilization", th: "การปฏิสนธิ", cat: "Reproduction", def: "Joining of a haploid sperm cell with a haploid egg cell inside an ovule to form a zygote (L1–L2)." },
+    { en: "Dormancy", th: "ระยะพักตัว", cat: "Reproduction", def: "A period of no plant or seed growth until environmental conditions are favorable (L1)." },
+    { en: "Germination", th: "การงอกของเมล็ด", cat: "Reproduction", def: "The process of a seed beginning to grow into a new sporophyte plant (L1–L2)." },
+    { en: "Biennial", th: "พืชสองปี", cat: "Reproduction", def: "A plant that takes two growing seasons to produce flowers and complete its life cycle (L1)." },
+    { en: "Sporophyte (2n)", th: "สปอโรไฟต์ (ระยะดิพลอยด์)", cat: "Reproduction", def: "The diploid (2n) stage of a plant life cycle that produces haploid spores by meiosis (L1–L2)." },
+    { en: "Gametophyte (n)", th: "แกมีโทไฟต์ (ระยะแฮพลอยด์)", cat: "Reproduction", def: "The haploid (n) stage of a plant life cycle that produces eggs and sperms (L1–L2)." },
+    { en: "Alternation of Generations", th: "การสืบพันธุ์แบบสลับ", cat: "Reproduction", def: "Life cycle alternating between haploid (gametophyte) and diploid (sporophyte) generations (L2–L3)." },
+    { en: "Embryo", th: "เอ็มบริโอ (ต้นอ่อน)", cat: "Reproduction", def: "Young diploid plant formed from a zygote; the beginning of the sporophyte stage in seed plants (L1–L2)." },
+    { en: "Mitosis", th: "การแบ่งเซลล์แบบไมโทซิส", cat: "Reproduction", def: "Cell division resulting in two genetically identical daughter cells (L2–L3)." },
+    { en: "Ovary & Ovule", th: "รังไข่ และ ออวุล", cat: "Reproduction", def: "Ovary is at the base of the pistil (becomes fruit); ovule inside holds the egg (becomes seed) (L3)." },
+    { en: "Gymnosperm / Conifer", th: "พืชเมล็ดเปลือย / พืชจำพวกสน", cat: "Reproduction", def: "Flowerless seed plants producing naked seeds inside cones, not surrounded by fruit (L1–L3)." },
+    { en: "Angiosperm", th: "พืชดอก", cat: "Reproduction", def: "Flowering seed plants whose seeds develop inside a protective fruit (L2–L3)." },
+    { en: "Spore", th: "สปอร์", cat: "Reproduction", def: "Single haploid cell used by seedless plants (mosses, ferns) to grow into a gametophyte (L1–L3)." },
+    { en: "Plant Propagation", th: "การขยายพันธุ์พืช", cat: "Propagation", def: "Creating new plants from existing ones through sexual (seeds) or asexual (cloning) methods (L4)." },
+    { en: "Cutting", th: "การปักชำ", cat: "Propagation", def: "Cutting a stem, leaf, or root part and planting it in soil or water to grow a clone (L4)." },
+    { en: "Layering", th: "การตอนกิ่ง / โน้มกิ่ง", cat: "Propagation", def: "Bending a branch to soil so it grows roots while still attached to the parent plant (e.g., jasmine) (L4)." },
+    { en: "Grafting", th: "การต่อกิ่ง", cat: "Propagation", def: "Joining parts of two plants to grow as one, combining desirable traits (L4)." },
+    { en: "Division", th: "การแยกกอ", cat: "Propagation", def: "Splitting one large plant into smaller rooted plants (L4)." },
+    { en: "Plant Tissue Culture", th: "การเพาะเลี้ยงเนื้อเยื่อพืช", cat: "Propagation", def: "Growing small plant tissue in sterile nutrient jelly to produce many disease-free rare plants (e.g., orchids) (L4)." },
+    { en: "Photosynthesis", th: "การสังเคราะห์ด้วยแสง", cat: "Energy & Transport", def: "Process in chloroplasts converting light energy, water, and CO₂ into glucose and oxygen (L5–L6)." },
+    { en: "Chloroplast & Chlorophyll", th: "คลอโรพลาสต์ และ คลอโรฟิลล์", cat: "Energy & Transport", def: "Organelle (chloroplast) and green pigment (chlorophyll) that absorb light energy for photosynthesis (L5, L7)." },
+    { en: "Cellular Respiration", th: "การหายใจระดับเซลล์", cat: "Energy & Transport", def: "Process in cytoplasm and mitochondria breaking down glucose + O₂ into CO₂, water, and ATP energy (L5–L6)." },
+    { en: "Xylem", th: "ไซเล็ม (ท่อลำเลียงน้ำ)", cat: "Energy & Transport", def: "Vascular tissue providing one-way upward transport of water from roots to stems and leaves (L5–L6)." },
+    { en: "Phloem", th: "โฟลเอ็ม (ท่อลำเลียงอาหาร)", cat: "Energy & Transport", def: "Vascular tissue transporting sugar (energy) from leaves to cells throughout the plant (L5–L6)." },
+    { en: "Stomata", th: "ปากใบ", cat: "Energy & Transport", def: "Tiny openings in leaves where CO₂, O₂, and water vapor pass in and out (L6)." },
+    { en: "Macronutrient", th: "ธาตุอาหารหลัก", cat: "Nutrients", def: "Essential substance needed by plants in large amounts (e.g., N, P, K, Ca, Mg, S) (L7)." },
+    { en: "Micronutrient", th: "ธาตุอาหารรอง / เสริม", cat: "Nutrients", def: "Essential substance needed by plants in small amounts for healthy growth (L7)." },
+    { en: "Nitrogen (N)", th: "ไนโตรเจน", cat: "Nutrients", def: "Part of chlorophyll, proteins, and DNA; deficiency causes yellowing/pale green lower leaves (L7)." },
+    { en: "Phosphorus (P)", th: "ฟอสฟอรัส", cat: "Nutrients", def: "Part of genetic material; controls flowering, fruit setting, and seed formation (L7)." },
+    { en: "Potassium (K)", th: "โพแทสเซียม", cat: "Nutrients", def: "Aids water absorption/transport and controls opening and closing of stomata (L7)." },
+    { en: "Magnesium (Mg)", th: "แมกนีเซียม", cat: "Nutrients", def: "Part of the chlorophyll molecule; deficiency causes interveinal yellowing with green veins (L7)." },
+    { en: "Calcium (Ca) & Sulphur (S)", th: "แคลเซียม และ กำมะถัน", cat: "Nutrients", def: "Calcium helps absorb nitrogen and aids seed germination; Sulphur gives plants unique smells (L7)." }
+  ];
+
+  /* ==================== IN-MEMORY STATE ==================== */
+  const appState = {
+    activeTab: "all",
+    selfTestMode: false,
+    revealedIds: new Set(),
+    thaiVisible: true,
+    searchQuery: "",
+    glossCategory: "All",
+    grades: {},
+    studentName: "",
+    studentNo: "",
+    studentClass: "M. 1/4 (Grade 7 SMBP 1.4)"
+  };
+
+  let summaryChartInstance = null;
+
+  /* Flatten all items for fast lookup */
+  const ALL_ITEMS = [];
+  LESSONS.forEach(lesson => {
+    lesson.sections.forEach(sec => {
+      sec.items.forEach(it => {
+        ALL_ITEMS.push({
+          ...it,
+          lessonId: lesson.id,
+          lessonCode: lesson.code,
+          lessonTitle: lesson.title,
+          page: sec.page,
+          secTitle: sec.title
+        });
+      });
+    });
+  });
+
+  function loadStorage() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return;
+      const parsed = JSON.parse(raw);
+      if (parsed && typeof parsed === "object") {
+        if (parsed.grades && typeof parsed.grades === "object") appState.grades = parsed.grades;
+        if (typeof parsed.studentName === "string") appState.studentName = parsed.studentName;
+        if (typeof parsed.studentNo === "string") appState.studentNo = parsed.studentNo;
+        if (typeof parsed.studentClass === "string" && parsed.studentClass.trim()) appState.studentClass = parsed.studentClass;
+      }
+    } catch (e) { /* sandbox-safe fallback */ }
+  }
+
+  function saveStorage() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({
+        grades: appState.grades,
+        studentName: appState.studentName,
+        studentNo: appState.studentNo,
+        studentClass: appState.studentClass
+      }));
+    } catch (e) { /* sandbox-safe fallback */ }
+  }
+
+  function showToast(msg) {
+    const el = document.getElementById("toast");
+    el.textContent = msg;
+    el.classList.add("show");
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(() => el.classList.remove("show"), 2600);
+  }
+
+  /* ==================== RENDER NAVIGATION ==================== */
+  function renderNavTabs() {
+    const nav = document.getElementById("navTabs");
+    const tabs = [
+      { id: "all", label: "All Lessons (pp. 74–87)" },
+      ...LESSONS.map(l => ({ id: l.id, label: l.shortTab })),
+      { id: "glossary", label: "EN–TH Glossary" },
+      { id: "summary", label: "Self-Grade Summary", cls: "tab-summary" }
+    ];
+    nav.innerHTML = tabs.map(t => {
+      const active = appState.activeTab === t.id ? "active" : "";
+      const extra = t.cls || "";
+      return `<button type="button" class="tab-btn ${extra} ${active}" data-tab="${t.id}">${t.label}</button>`;
+    }).join("");
+  }
+
+  /* ==================== COMPUTE STATS ==================== */
+  function getLessonStats(lessonId) {
+    const items = lessonId ? ALL_ITEMS.filter(i => i.lessonId === lessonId) : ALL_ITEMS;
+    let checked = 0, correct = 0, review = 0;
+    items.forEach(i => {
+      const g = appState.grades[i.id];
+      if (g === "correct") { checked++; correct++; }
+      else if (g === "review") { checked++; review++; }
+    });
+    const acc = checked > 0 ? Math.round((correct / checked) * 100) : null;
+    return { total: items.length, checked, correct, review, acc };
+  }
+
+  function updateHUD() {
+    const s = getLessonStats(null);
+    document.getElementById("hudTotal").textContent = String(s.total);
+    document.getElementById("heroTotalItems").textContent = `${s.total} Items`;
+    document.getElementById("hudChecked").textContent = String(s.checked);
+    document.getElementById("hudCorrect").textContent = String(s.correct);
+    document.getElementById("hudAccuracy").textContent = s.acc === null ? "—" : `${s.acc}%`;
+
+    LESSONS.forEach(l => {
+      const ls = getLessonStats(l.id);
+      const txtEl = document.getElementById(`prog-txt-${l.id}`);
+      const barEl = document.getElementById(`prog-bar-${l.id}`);
+      if (txtEl) txtEl.textContent = `Checked: ${ls.checked}/${ls.total} · ✓ ${ls.correct}`;
+      if (barEl) barEl.style.width = `${ls.total ? Math.round((ls.checked / ls.total) * 100) : 0}%`;
+    });
+  }
+
+  /* ==================== RENDER LESSONS ==================== */
+  function stripHtml(html) {
+    return html.replace(/<[^>]*>/g, " ").toLowerCase();
+  }
+
+  function renderLessons() {
+    const container = document.getElementById("lessonsContainer");
+    const q = appState.searchQuery.trim().toLowerCase();
+    const targetLessons = appState.activeTab === "all"
+      ? LESSONS
+      : LESSONS.filter(l => l.id === appState.activeTab);
+
+    let html = "";
+    let totalMatchedItems = 0;
+
+    targetLessons.forEach(lesson => {
+      let sectionsHtml = "";
+      let lessonMatches = 0;
+      let lastPage = "";
+
+      lesson.sections.forEach(sec => {
+        const matchedItems = sec.items.filter(it => {
+          if (!q) return true;
+          const hay = stripHtml(`${lesson.code} ${lesson.title} ${lesson.thai} ${sec.page} ${sec.title} ${it.prompt} ${it.answer} ${it.thai || ""} ${it.teacherNote || ""}`);
+          return hay.includes(q);
+        });
+        if (matchedItems.length === 0) return;
+        lessonMatches += matchedItems.length;
+        totalMatchedItems += matchedItems.length;
+
+        if (sec.page !== lastPage) {
+          sectionsHtml += `
+            <div class="page-divider">
+              <span class="page-pill">Workbook ${sec.page}</span>
+              <div class="page-line"></div>
+            </div>`;
+          lastPage = sec.page;
+        }
+
+        const wbHtml = sec.wordBank
+          ? `<div class="word-bank"><span class="wb-label">Word Bank:</span>${sec.wordBank.map(w => `<span class="wb-chip">${w}</span>`).join("")}</div>`
+          : "";
+
+        const rowsHtml = matchedItems.map(it => {
+          const grade = appState.grades[it.id] || null;
+          const rowCls = grade === "correct" ? "row-correct" : (grade === "review" ? "row-review" : "");
+          const isRev = appState.revealedIds.has(it.id) ? "revealed" : "";
+          const pillCls = it.long ? "ans-pill ans-long" : "ans-pill";
+          const noteHtml = it.teacherNote ? `<span class="teacher-note">${it.teacherNote}</span>` : "";
+          const thaiHtml = it.thai ? `<span class="thai-note">${it.thai}</span>` : "";
+
+          return `
+            <tr class="${rowCls}" data-row="${it.id}">
+              <td class="num-col">${it.num}</td>
+              <td>${it.prompt}</td>
+              <td>
+                <span class="${pillCls} ${isRev}" data-reveal="${it.id}">${it.answer}</span>
+                ${thaiHtml}
+                ${noteHtml}
+              </td>
+              <td class="grade-col no-print">
+                <div class="grade-btns">
+                  <button type="button" class="g-btn ${grade === "correct" ? "active-ok" : ""}" data-grade-id="${it.id}" data-grade-val="correct" title="Mark Correct">✓</button>
+                  <button type="button" class="g-btn ${grade === "review" ? "active-rev" : ""}" data-grade-id="${it.id}" data-grade-val="review" title="Mark for Revision">✗</button>
+                </div>
+              </td>
+            </tr>`;
+        }).join("");
+
+        sectionsHtml += `
+          <div class="sec-box">
+            <div class="sec-head">
+              <h3 class="sec-title">${sec.title}</h3>
+              <span class="sec-thai">${sec.thai}</span>
+            </div>
+            <p class="sec-dir"><strong>Directions:</strong> ${sec.directions}</p>
+            ${wbHtml}
+            <div class="tbl-scroll">
+              <table class="ak-table">
+                <thead>
+                  <tr>
+                    <th class="num-col">${sec.headers[0]}</th>
+                    <th>${sec.headers[1]}</th>
+                    <th>${sec.headers[2]}</th>
+                    <th class="grade-col no-print">${sec.headers[3]}</th>
+                  </tr>
+                </thead>
+                <tbody>${rowsHtml}</tbody>
+              </table>
+            </div>
+          </div>`;
+      });
+
+      if (lessonMatches === 0) return;
+
+      const diag = DIAGRAMS[lesson.id];
+      const ls = getLessonStats(lesson.id);
+      const pct = ls.total ? Math.round((ls.checked / ls.total) * 100) : 0;
+
+      html += `
+        <article class="lesson-block" id="lesson-${lesson.id}">
+          <div class="lesson-header">
+            <div>
+              <span class="lesson-code">${lesson.code}</span>
+              <h2 class="lesson-title">${lesson.title}</h2>
+              <p class="lesson-thai">${lesson.thai}</p>
+            </div>
+            <div class="lesson-meta-right">
+              <div class="page-badge">${lesson.pages}</div>
+              <div class="lesson-prog-text" id="prog-txt-${lesson.id}">Checked: ${ls.checked}/${ls.total} · ✓ ${ls.correct}</div>
+              <div class="prog-track"><div class="prog-fill" id="prog-bar-${lesson.id}" style="width:${pct}%"></div></div>
+            </div>
+          </div>
+          <div class="lesson-body">
+            ${!q && diag ? `
+              <div class="diagram-card">
+                <div class="diagram-header">
+                  <div class="diagram-title">${diag.title}</div>
+                  <span class="diagram-tag">${diag.tag}</span>
+                </div>
+                <div class="svg-wrap">${diag.svg}</div>
+              </div>` : ""}
+            ${sectionsHtml}
+          </div>
+        </article>`;
+    });
+
+    if (totalMatchedItems === 0) {
+      container.innerHTML = `<div class="empty-msg">No workbook items matched "<strong>${appState.searchQuery}</strong>". Try clearing the search box or switching to "All Lessons".</div>`;
+    } else {
+      container.innerHTML = html;
+    }
+  }
+
+  /* ==================== RENDER GLOSSARY ==================== */
+  function renderGlossary() {
+    const cats = ["All", "Reproduction", "Propagation", "Energy & Transport", "Nutrients"];
+    const filterBox = document.getElementById("glossFilters");
+    filterBox.innerHTML = cats.map(c =>
+      `<button type="button" class="g-filter ${appState.glossCategory === c ? "active" : ""}" data-gcat="${c}">${c}</button>`
+    ).join("");
+
+    const q = appState.searchQuery.trim().toLowerCase();
+    const list = GLOSSARY.filter(g => {
+      const catOk = appState.glossCategory === "All" || g.cat === appState.glossCategory;
+      if (!catOk) return false;
+      if (!q) return true;
+      return `${g.en} ${g.th} ${g.def} ${g.cat}`.toLowerCase().includes(q);
+    });
+
+    const grid = document.getElementById("glossGrid");
+    if (list.length === 0) {
+      grid.innerHTML = `<div class="empty-msg" style="grid-column:1/-1;">No glossary terms matched your filter.</div>`;
+      return;
+    }
+    grid.innerHTML = list.map(g => `
+      <div class="gloss-card">
+        <div class="gloss-en">${g.en}</div>
+        <div class="gloss-th thai-text">${g.th}</div>
+        <p class="gloss-def">${g.def}</p>
+        <span class="gloss-tag">${g.cat}</span>
+      </div>`).join("");
+  }
+
+  /* ==================== RENDER SUMMARY & CHART ==================== */
+  function renderSummary() {
+    const overall = getLessonStats(null);
+    document.getElementById("sumChecked").textContent = `${overall.checked} / ${overall.total}`;
+    document.getElementById("sumCorrect").textContent = String(overall.correct);
+    document.getElementById("sumReview").textContent = String(overall.review);
+    document.getElementById("sumAccuracy").textContent = overall.acc === null ? "—" : `${overall.acc}%`;
+
+    const tbody = document.getElementById("summaryTableBody");
+    const labels = [];
+    const accData = [];
+    const chkData = [];
+
+    tbody.innerHTML = LESSONS.map(l => {
+      const s = getLessonStats(l.id);
+      labels.push(l.code);
+      accData.push(s.acc === null ? 0 : s.acc);
+      chkData.push(s.total ? Math.round((s.checked / s.total) * 100) : 0);
+      return `
+        <tr>
+          <td><strong>${l.code}</strong></td>
+          <td>${l.title}</td>
+          <td>${l.pages}</td>
+          <td style="text-align:center;">${s.checked} / ${s.total}</td>
+          <td style="text-align:center;color:#15803D;font-weight:700;">${s.correct}</td>
+          <td style="text-align:center;color:#B91C1C;font-weight:700;">${s.review}</td>
+          <td style="text-align:center;font-weight:700;">${s.acc === null ? "—" : s.acc + "%"}</td>
+        </tr>`;
+    }).join("");
+
+    /* Revision list */
+    const revItems = ALL_ITEMS.filter(i => appState.grades[i.id] === "review");
+    const revBox = document.getElementById("revisionList");
+    if (revItems.length === 0) {
+      revBox.innerHTML = `<div class="empty-msg">No items are currently flagged for revision (✗). Mark any tricky workbook answers with ✗ to build your personal revision checklist here.</div>`;
+    } else {
+      revBox.innerHTML = `
+        <div class="tbl-scroll">
+          <table class="ak-table">
+            <thead>
+              <tr>
+                <th>Lesson / Page</th>
+                <th>Section &amp; #</th>
+                <th>Question</th>
+                <th>Correct Key</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${revItems.map(it => `
+                <tr class="row-review">
+                  <td><strong>${it.lessonCode}</strong><br/><span style="font-size:13px;color:var(--ink-500);">${it.page}</span></td>
+                  <td>${it.secTitle}<br/><strong>Item #${it.num}</strong></td>
+                  <td>${it.prompt}</td>
+                  <td><span class="ans-pill ${it.long ? "ans-long" : ""}">${it.answer}</span></td>
+                </tr>`).join("")}
+            </tbody>
+          </table>
+        </div>`;
+    }
+
+    /* Render Chart.js */
+    const canvas = document.getElementById("summaryChart");
+    if (typeof Chart !== "undefined" && canvas) {
+      if (summaryChartInstance) {
+        summaryChartInstance.destroy();
+        summaryChartInstance = null;
+      }
+      summaryChartInstance = new Chart(canvas.getContext("2d"), {
+        type: "bar",
+        data: {
+          labels: labels,
+          datasets: [
+            {
+              label: "Self-Grading Accuracy (%)",
+              data: accData,
+              backgroundColor: "rgba(27, 107, 74, 0.85)",
+              borderColor: "#0F3D2E",
+              borderWidth: 1.5,
+              borderRadius: 6
+            },
+            {
+              label: "Workbook Completion (%)",
+              data: chkData,
+              backgroundColor: "rgba(217, 119, 6, 0.35)",
+              borderColor: "#B45309",
+              borderWidth: 1.5,
+              borderRadius: 6
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            y: {
+              beginAtZero: true,
+              max: 100,
+              ticks: {
+                callback: v => v + "%",
+                font: { family: "Times New Roman", size: 13 }
+              }
+            },
+            x: {
+              ticks: {
+                font: { family: "Times New Roman", size: 13, weight: "bold" }
+              }
+            }
+          },
+          plugins: {
+            legend: {
+              labels: {
+                font: { family: "Times New Roman", size: 14 }
+              }
+            }
+          }
+        }
+      });
+    }
+  }
+
+  /* ==================== MASTER VIEW SWITCH ==================== */
+  function renderActiveView() {
+    renderNavTabs();
+    const lessonsEl = document.getElementById("lessonsContainer");
+    const glossEl = document.getElementById("glossaryView");
+    const sumEl = document.getElementById("summaryView");
+
+    lessonsEl.classList.add("hidden-view");
+    glossEl.classList.add("hidden-view");
+    sumEl.classList.add("hidden-view");
+
+    if (appState.activeTab === "glossary") {
+      glossEl.classList.remove("hidden-view");
+      renderGlossary();
+    } else if (appState.activeTab === "summary") {
+      sumEl.classList.remove("hidden-view");
+      renderSummary();
+    } else {
+      lessonsEl.classList.remove("hidden-view");
+      renderLessons();
+    }
+    updateHUD();
+  }
+
+  /* ==================== EVENT LISTENERS ==================== */
+  function bindEvents() {
+    /* Tabs */
+    document.getElementById("navTabs").addEventListener("click", e => {
+      const btn = e.target.closest("[data-tab]");
+      if (!btn) return;
+      appState.activeTab = btn.getAttribute("data-tab");
+      renderActiveView();
+    });
+
+    /* Lessons container delegation (grade buttons + self-test reveal) */
+    document.getElementById("lessonsContainer").addEventListener("click", e => {
+      const gBtn = e.target.closest("[data-grade-id]");
+      if (gBtn) {
+        const id = gBtn.getAttribute("data-grade-id");
+        const val = gBtn.getAttribute("data-grade-val");
+        if (appState.grades[id] === val) {
+          delete appState.grades[id];
+        } else {
+          appState.grades[id] = val;
+        }
+        saveStorage();
+        const tr = gBtn.closest("tr");
+        if (tr) {
+          tr.classList.remove("row-correct", "row-review");
+          const cur = appState.grades[id];
+          if (cur === "correct") tr.classList.add("row-correct");
+          if (cur === "review") tr.classList.add("row-review");
+          tr.querySelectorAll("[data-grade-id]").forEach(b => {
+            b.classList.remove("active-ok", "active-rev");
+            if (cur === "correct" && b.getAttribute("data-grade-val") === "correct") b.classList.add("active-ok");
+            if (cur === "review" && b.getAttribute("data-grade-val") === "review") b.classList.add("active-rev");
+          });
+        }
+        updateHUD();
+        return;
+      }
+
+      const revEl = e.target.closest("[data-reveal]");
+      if (revEl && appState.selfTestMode) {
+        const id = revEl.getAttribute("data-reveal");
+        appState.revealedIds.add(id);
+        revEl.classList.add("revealed");
+      }
+    });
+
+    /* Glossary category filters */
+    document.getElementById("glossFilters").addEventListener("click", e => {
+      const btn = e.target.closest("[data-gcat]");
+      if (!btn) return;
+      appState.glossCategory = btn.getAttribute("data-gcat");
+      renderGlossary();
+    });
+
+    /* Search */
+    const searchInput = document.getElementById("searchInput");
+    const clearBtn = document.getElementById("searchClearBtn");
+    searchInput.addEventListener("input", () => {
+      appState.searchQuery = searchInput.value;
+      clearBtn.style.display = appState.searchQuery ? "block" : "none";
+      if (appState.activeTab === "glossary") renderGlossary();
+      else if (appState.activeTab === "summary") {
+        appState.activeTab = "all";
+        renderActiveView();
+      } else {
+        renderLessons();
+      }
+    });
+    clearBtn.addEventListener("click", () => {
+      searchInput.value = "";
+      appState.searchQuery = "";
+      clearBtn.style.display = "none";
+      renderActiveView();
+    });
+
+    /* Self-Test Mode */
+    const selfTestBtn = document.getElementById("selfTestBtn");
+    selfTestBtn.addEventListener("click", () => {
+      appState.selfTestMode = !appState.selfTestMode;
+      appState.revealedIds.clear();
+      document.body.classList.toggle("self-test-on", appState.selfTestMode);
+      selfTestBtn.textContent = appState.selfTestMode ? "Self-Test Mode: ON" : "Self-Test Mode: OFF";
+      selfTestBtn.className = appState.selfTestMode ? "btn btn-gold-active" : "btn btn-emerald-outline";
+      renderLessons();
+      showToast(appState.selfTestMode ? "Self-Test Mode ON — Click any masked answer to reveal." : "Self-Test Mode OFF — All answers visible.");
+    });
+
+    /* Reveal All */
+    document.getElementById("revealAllBtn").addEventListener("click", () => {
+      if (!appState.selfTestMode) {
+        showToast("All answers are already visible.");
+        return;
+      }
+      ALL_ITEMS.forEach(i => appState.revealedIds.add(i.id));
+      document.querySelectorAll(".ans-pill").forEach(el => el.classList.add("revealed"));
+      showToast("All answers revealed.");
+    });
+
+    /* Thai Bilingual Toggle */
+    const thaiBtn = document.getElementById("thaiToggleBtn");
+    thaiBtn.addEventListener("click", () => {
+      appState.thaiVisible = !appState.thaiVisible;
+      document.body.classList.toggle("hide-thai", !appState.thaiVisible);
+      thaiBtn.textContent = appState.thaiVisible ? "Thai Bilingual: ON" : "Thai Bilingual: OFF";
+      thaiBtn.className = appState.thaiVisible ? "btn btn-emerald" : "btn btn-emerald-outline";
+    });
+
+    /* Print */
+    document.getElementById("printBtn").addEventListener("click", () => {
+      window.print();
+    });
+
+    /* Reset Modal */
+    const modal = document.getElementById("resetModal");
+    document.getElementById("resetBtn").addEventListener("click", () => modal.classList.add("open"));
+    document.getElementById("cancelResetBtn").addEventListener("click", () => modal.classList.remove("open"));
+    modal.addEventListener("click", e => { if (e.target === modal) modal.classList.remove("open"); });
+    document.getElementById("confirmResetBtn").addEventListener("click", () => {
+      appState.grades = {};
+      saveStorage();
+      modal.classList.remove("open");
+      renderActiveView();
+      showToast("All self-grading marks have been reset.");
+    });
+
+    /* Student metadata inputs */
+    const stuName = document.getElementById("stuName");
+    const stuNo = document.getElementById("stuNo");
+    const stuClass = document.getElementById("stuClass");
+    stuName.value = appState.studentName;
+    stuNo.value = appState.studentNo;
+    stuClass.value = appState.studentClass;
+
+    stuName.addEventListener("input", () => { appState.studentName = stuName.value; saveStorage(); });
+    stuNo.addEventListener("input", () => { appState.studentNo = stuNo.value; saveStorage(); });
+    stuClass.addEventListener("input", () => { appState.studentClass = stuClass.value; saveStorage(); });
+  }
+
+  /* ==================== INIT ==================== */
+  loadStorage();
+  bindEvents();
+  renderActiveView();
+})();
+</script>
+</body>
+</html>
